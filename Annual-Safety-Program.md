@@ -1,6 +1,6 @@
 Lab members are required to be acquainted with the lab's Annual Safety Program.
 
-This [document](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Annual%20Safety%20Program/asp_cohenlab_2021_2022.pdf) curates all the potential hazards to personnel and the environment and the means to prevent, mitigate, and handle them. The document is renewed each year depending on activities planned in the lab.
+This [document](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Annual%20Safety%20Program/asp_cohenlab_uptodate.pdf) curates all the potential hazards to personnel and the environment and the means to prevent, mitigate, and handle them. The document is renewed each year depending on activities planned in the lab.
 
 Questions about the content of the document can be addressed to the PI or to Dr. Dalia Seger from the [safety unit](http://www.weizmann.ac.il/safety/).
 
