@@ -21,6 +21,7 @@ In this manual we also set the basic expectation from all lab members (including
 ## Expectations and Responsibilities
 ### Everyone
 **Big Picture**
+
 Science is hard. It can be stressful. But it's also fun and rewarding. In our lab we want to make sure that each of us experiences a supportive and positive environment that allows growth, creativity, and ambition. In tandem, we strongly believe in teamwork and in engaging and positive criticism. To maintain such an environment, we all have to do a few things.
 
 * Work on what you’re passionate about, work hard at it, and be proud of it. Find it easy to recall a recent time when you were enjoying yourself in the lab, were happy to come in in the morning, or felt proud telling friends and family about your work. Tell Yarden if you don't.
