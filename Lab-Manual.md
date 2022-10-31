@@ -96,7 +96,8 @@ With your boots on the ground you are expected to:
 
 ## Code of Conduct
 
-All lab members must adhere to the Weizmann Institute's [Ethical Code](https://www.weizmann.ac.il/RGP/sites/RGP/files/Compliance/wis_code_of_ethics-190528.pdf) and [Code of Conduct] (https://www.weizmann.ac.il/pages/about-institute/code-ethical-conduct#:~:text=All%20members%20of%20the%20Institute,applicable%20Institute%20policies%20and%20procedures).
+All lab members must adhere to the Weizmann Institute's [Ethical Code](https://www.weizmann.ac.il/RGP/sites/RGP/files/Compliance/wis_code_of_ethics-190528.pdf) and 
+[Code of Conduct](https://www.weizmann.ac.il/pages/about-institute/code-ethical-conduct#:~:text=All%20members%20of%20the%20Institute,applicable%20Institute%20policies%20and%20procedures).
 
 ### Interpersonal Conduct
 
