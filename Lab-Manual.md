@@ -76,7 +76,7 @@ As experienced scientists you are expected to:
 **Students**
 
 As a scientist in training you are expected to:
-Develop and focus on your dissertation research. While MSc work do not always culminate in a published paper, a PhD dissertation should be important enough to tell the world about it in one, and often more, papers. This mean that you should strive to tackle a big-picture question.
+* Develop and focus on your dissertation research. While MSc work do not always culminate in a published paper, a PhD dissertation should be important enough to tell the world about it in one, and often more, papers. This mean that you should strive to tackle a big-picture question.
 * Help instruct new students in the lab when they need it – either because they ask, or because I ask you to. 
 * Advanced PhD students are expected to be very independent in leading their main project. This opens the opportunity to collaborate and mentor other students. Collaborative efforts make data collection and processing faster and more accurate. It is encouraged. 
 * Present your work at departmental events, at other labs (if invited), and at conferences. 
