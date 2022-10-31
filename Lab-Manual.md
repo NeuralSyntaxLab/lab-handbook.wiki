@@ -100,9 +100,19 @@ All lab members must adhere to the Weizmann Institute's [Ethical Code](https://w
 
 ### Interpersonal Conduct
 
+**Taking care of our lab-environment**
+
 Put simply, be a descent person. The lab is an environment that must be free of harassment and discrimination, on any grounds. If you notice someone being harassed, or are harassed yourself, tell Yarden immediately. If Yarden is the cause of your concern, then reach out to the department chair or another trusted faculty member in the department.
 
 We understand that lack of communication, stress, and various interpersonal differences can lead to misunderstandings and tensions. Fostering a responsible scientific society we expect that intellectual debate, criticism, and engagement in good faith will sometimes cause unintended friction. Being adults that believe in moderation, we do not fear such cases but must be aware that they might come and that we ourselves may be the cause.  
+
+**Taking Photos, Audio recording, and Videos**
+
+Do not take pictures, film, or record audio of lab members without their concent. Doing so will hurt the safe environment we're building. *Note* that recording birdsong may capture speaking humans too.
+
+Even if you have the lab member's permission, do not share such materials online without Yarden's concent. These may contain proprietry or confidencial materials. 
+
+Definitely don't share photos or videos of animals, in any state, without explicit approval by Yarden given to each item.
 
 ### Scientific Integrity
 
@@ -131,16 +141,26 @@ Publishing analysis pipelines through github will allow other reserachers to not
 **Authorship**
 
 We follow the accepted community guidelines. Briefly stated:
-**
+
+*Authorship credit should reflect the individual's contribution to the study. An author is considered anyone involved with initial research design, data collection and analysis, manuscript drafting, and final approval. However, the following do not necessarily qualify for authorship: providing funding or resources, mentorship, or contributing research but not helping with the publication itself. All authors on a manuscript, most prominently the primary author(s), assume responsibility for its content.*
+Every project in the lab has a main person, most commonly a student or a postdoc, that can expect being a first author on the main paper resulting from the project. This will be somehting Yarden will probably say explicitely at least once when the project starts (often more than once since he tends to repeat himself). That person will have a lead role in the project. If and when more people join a project, are there from the beginning, or contribute briefly (but significantly), these people may merit middle authorship. This will be discussed openly with all parties and decided upon.
+
+When doubt and disagreent arise, the PI has the final word in deciding about authorship.
+
+In some cases, when lead-role students or postdocs hand their project to someone else it will likely mean that they also hand their first authorship. In case by case basis it may be merited to consider co-first authorship. 
+
+All of these issues will be discussed openly, and you should feel free to bring them up if you are not sure of your authorship status or want to challenge it. 
+
+**Old Projects**
+
+If a student or post-doc collects a dataset but does not completely analyze it or write it up within 3 years after the end of data collection, Yarden will re-assign the project (if appropriate) to another person to expedite publication. If a student or post-doc voluntarily relinquishes their rights to the project prior to the 3-year window, Yarden will also re-assign the project to another individual. This policy is here to prevent data from remaining unpublished, but is meant to give priority to the person who collected the data initially.
+
+### Animal Experimentation
+
+We conduct all our work with animals following approved [IACUC protocols](https://www.weizmann.ac.il/pages/animal-research).
 
 
-**Taking Photos, Audio recording, and Videos**
 
-Do not take pictures, film, or record audio of lab members without their concent. Doing so will hurt the safe environment we're building. *Note* that recording birdsong may capture speaking humans too.
-
-Even if you have the lab member's permission, do not share such materials online without Yarden's concent. These may contain proprietry or confidencial materials. 
-
-Definitely don't share photos or videos of animals, in any state, without explicit approval by Yarden given to each item.
 
 
 
