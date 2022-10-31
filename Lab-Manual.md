@@ -41,10 +41,58 @@ Science is hard. It can be stressful. But it's also fun and rewarding. In our la
 * Have a life outside of the lab. Join lab social activities. Plan them if you wish :) But also disengage, take care of your mental and physical health, and don’t ever feel bad for taking time off work.
 
 **Small Picture**
+
 * If you’re sick, stay home and take care of yourself. Because you need it, and also because others don’t need to get sick. 
 * You aren’t expected to come into lab on weekends and holidays, and you aren’t expected to stay late at night. You are expected to get your work done (whatever time of day you like to do it).
 * Show up to your meetings, classes, and lab meetings. We rarely work regular hours and no one is keeping track. Still, when you have animals in a chronic experiment their well-being, health, and very life, is in your hands at all times. Several procedures (see below) help with this but the responsibility is yours (and the PI's). Feel it. Act on it.
 * Make sure the door to the lab is locked if no one is inside. Turn off the lights if you’re the last one leaving for the day.
+* Keep the lab tidy. Eating at your office desk is fine, but clean up after yourself. Keep common areas uncluttered and clean.
+* Dress code is casual but not too casual to the point that you make others uncomfortable. Dressing up is tolerated :). Fashion advices to the PI are appreciated .. but he is a lost cause.
+
+**The Principal Investigator**
+
+As head of the lab I promise to:
+* Support you (scientifically, emotionally, financially)
+* Attempt to provide a role model for how to be enthusiastic about your work and how to fail, fail again, fail some more, and succeed.
+* Give you feedback on a timely basis, including feedback on project ideas, posters, talks, manuscripts, figures, grants.
+* Be available in person and via e-mail on a regular basis, including regular meetings to discuss your research (and anything else you’d like to discuss).
+* Respect your independence, intellectual space, and ideas.
+* Support your career development by introducing you to other researchers in the field, promoting your work at talks, writing recommendation letters for you, and letting you attend conferences as often as finances permit.
+* Help you prepare for the next step of your career, whether it’s a post-doc, a faculty job, or a job outside of academia. Provide opportunities for responsibility, leadership, and growth.
+* Care for your emotional and physical well-being, and prioritize that above all else.
+
+**Postdocs**
+
+As experienced scientists you are expected to:
+* Develop your own independent line of research. While it is almost guaranteed that you will be hired to work on a specific project and find yourself immersed in it, your route to independence should not be ignored. I won't ignore it. 
+* Help train and mentor students in the lab when they need it – either because they ask, or because I ask you to. Seek opportunities to lead. Hone your soft skills.
+* Interact intellectually with me and with other lab mates. Challenge us. Teach us.
+* Present your work at departmental events, at other labs (if invited), and at conferences.
+* Apply for grants (e.g. [Rothchild](https://www.yadhanadiv.org.il/rothschild-fellows), [Azrieli](https://azrielifoundation.org/fellows/internationalpostdoctoral/)). Though I will only hire you if I can support you for at least one year and will be completely transparent about the lab's funding situation, it’s in your best interest to get experience writing grants – and if you get them, you’ll be helping out the entire lab as well as yourself.
+* Collaborate. It takes a village. Learn this early.
+* Apply for jobs (academic or otherwise) when you’re ready, but no later than the beginning of your 4th year of post-doc. 
+* Begin your postdoc training fully-aware of the tough academic job market. If you think you’d like to leave academia, that’s completely ok – but you should still treat your post-doc seriously, and talk to me about how to best train for a job outside academia.
+
+**Students**
+
+As a scientist in training you are expected to:
+Develop and focus on your dissertation research. While MSc work do not always culminate in a published paper, a PhD dissertation should be important enough to tell the world about it in one, and often more, papers. This mean that you should strive to tackle a big-picture question.
+* Help instruct new students in the lab when they need it – either because they ask, or because I ask you to. 
+* Advanced PhD students are expected to be very independent in leading their main project. This opens the opportunity to collaborate and mentor other students. Collaborative efforts make data collection and processing faster and more accurate. It is encouraged. 
+* Present your work at departmental events, at other labs (if invited), and at conferences. 
+* Apply for grants and awards if those are available. It’s a valuable experience, and best to get it
+early.
+* Around the 3rd year of the PhD (If you start after your MSc) start thinking about your next career moves. A PhD training in our multidicsiplinary lab is guaranteed to equip you with skills that are highly sought after in many places. Talk with Yarden and plan.  
+* You are responsible to meet your training-related deadlines. Don;t expect Yarden to remember :)
+* Prioritize time for research. Coursework and Traing are important, but ultimately your research gets you your PhD and prepares you for the next stage of your career.
+
+**Research Assistant \ Lab Manager**
+
+With your boots on the ground you are expected to:
+* Assist other lab members with data collection and analysis (unless you are working on your own independent project under the mentorship of another lab member or the PI, in which case you should work on that)
+* Keep a clear weekly schedule by talking to your student/postdoc mentor or the PI. Let us know if schoolwork or anything else is going to prevent you from following your schedule.
+* While not a must, try to attend lab meetings when your schedule permits, present at one of these lab meetings.
+* If you have commitments as an undergraduate (which, in high likelihood, you are), please make sure you meet those first. Work for the lab comes second. I insist!
 
 ## Code of Conduct
 
