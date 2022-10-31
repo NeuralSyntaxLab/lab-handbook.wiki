@@ -96,6 +96,54 @@ With your boots on the ground you are expected to:
 
 ## Code of Conduct
 
+All lab members must adhere to the Weizmann Institute's [Ethical Code](https://www.weizmann.ac.il/RGP/sites/RGP/files/Compliance/wis_code_of_ethics-190528.pdf) and [Code of Conduct] (https://www.weizmann.ac.il/pages/about-institute/code-ethical-conduct#:~:text=All%20members%20of%20the%20Institute,applicable%20Institute%20policies%20and%20procedures).
+
+### Interpersonal Conduct
+
+Put simply, be a descent person. The lab is an environment that must be free of harassment and discrimination, on any grounds. If you notice someone being harassed, or are harassed yourself, tell Yarden immediately. If Yarden is the cause of your concern, then reach out to the department chair or another trusted faculty member in the department.
+
+We understand that lack of communication, stress, and various interpersonal differences can lead to misunderstandings and tensions. Fostering a responsible scientific society we expect that intellectual debate, criticism, and engagement in good faith will sometimes cause unintended friction. Being adults that believe in moderation, we do not fear such cases but must be aware that they might come and that we ourselves may be the cause.  
+
+### Scientific Integrity
+
+**Research Misconduct**
+
+We adhere by the Weizmann Institute's policy on [Research Integrity and Responsible Conduct](https://www.weizmann.ac.il/RGP/sites/RGP/files/Compliance/190708-academic_integrity_and_rcr_policy.pdf)
+
+While we all see ourselves as ethical law abiding people there are personal and cultural reasons that bring scientists to research misconduct. Memorable, and thankfully rare, events of misconduct were documented in high calibre labs in our institute so we should not consider ourselves immune.
+
+If you are feeling pressured to succeed (publish or perish), you must bring it to Yarden's attention and discuss – but this pressure is something we all face and is never an excuse to fabricate, falsify, or plagiarize. Also, think about the goal of science and why you are here: you’re here to arrive at the truth, to get as close as we can to facts about the brain and behavior. Not only is research misconduct doing you a disservice, it’s also a disservice to the field. And it risks your entire career. It is never right and never worth it. Don’t do it. 
+
+**Reproducible Research**
+
+When you publish results they must be reproducible. This means, at the very least, that you can give your raw data to a peer and they should be able to reach your results. This is a crucial feature of your published work - the basis on which your future research stands (and that of anyone else that builds on your work). Reproducible research is an essential part of science, and an expectation for all projects in the lab. 
+
+Reproducible research starts with a well-organized and thorough lab notebook. While this is not its sole purpose, your lab notebook must allow you to retrace all the steps you took that eventually led you to your results. Take extensive notes on each step of your experiments and analysis. This means writing down how you did things every step of the way (and the order that you did things), from any pre-processing of the data, to running models, to statistical tests. 
+
+When writing code make sure that it is well documented. We all know what it’s like to sit down, quickly write a bunch of code to run an analysis without taking time to comment it, and then having no idea what we did a few months down the road. Comment your code so that every step is understandable by an outsider.
+
+Eventually, when publishing, we will not only publish the data but also the processing pipeline that makes the results robustly reproducible. Having a densely-detailed notebook will acertain that you will be able to publish this pipline. In most or all cases this should be done through the [lab github](https://github.com/NeuralSyntaxLab). Therefore, you are strongly encouraged to develop projects as private github repositories, include data matrices, include analysis code, include figure code, and eventually include Jupyter notebook (where applicable) and manuscript files (when possible). This will allow making the repository public upon manuscript publication.
+
+Publishing analysis pipelines through github will allow other reserachers to not only reproduce your results but also to replicate them (or fail to replicate, which is as important) useing their own data. 
+
+*Note*: Raw data is not to be shared via github but through services like [figshare](https://figshare.com/) and [dryad](https://datadryad.org/stash). This data will be stored in our lab DropBox (see below).
+
+**Authorship**
+
+We follow the accepted community guidelines. Briefly stated:
+**
+
+
+**Taking Photos, Audio recording, and Videos**
+
+Do not take pictures, film, or record audio of lab members without their concent. Doing so will hurt the safe environment we're building. *Note* that recording birdsong may capture speaking humans too.
+
+Even if you have the lab member's permission, do not share such materials online without Yarden's concent. These may contain proprietry or confidencial materials. 
+
+Definitely don't share photos or videos of animals, in any state, without explicit approval by Yarden given to each item.
+
+
+
 ## Lab Resources
 
 ## General Policies
