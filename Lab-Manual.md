@@ -160,7 +160,7 @@ If a student or post-doc collects a dataset but does not completely analyze it o
 
 We conduct all our work with animals following approved [IACUC protocols](https://www.weizmann.ac.il/pages/animal-research).
 
-At the end of fabulous article about [animal experiments in neuroscience](https://nautil.us/are-animal-experiments-justified-237393/) Greg Guitchounts (A scientist and a friend) writes:
+At the end of a fabulous article about [animal experiments in neuroscience](https://nautil.us/are-animal-experiments-justified-237393/) Greg Guitchounts (a scientist and a friend) writes:
 
 "*As for GRat66, it is not likely she will encounter a whole lot of physical pain in her lifetime, but neither will she experience freedom, the joy of parenting, or bonding with a mate. The opiate, lidocaine, and isoflurane all serve to keep her from facing the horrors of past vivisections. And yet, the whole ordeal must be a nightmare to her. A cumbersome piece of plastic has replaced the skin on the top of her head. She can’t see it, so in the first day after the surgery, whenever she moved too close to the water spout, she bumped up against it with her implant, unable to figure out why something was preventing her from running forward as she intended. She acclimated to it soon enough, and then, after about a week, the recordings began. For the rat, this meant that there was now a thin wire snaking up out of the electronics on her head, tethering her to a computer much like a string connects a child’s hand to a balloon.*
 
