@@ -160,10 +160,22 @@ If a student or post-doc collects a dataset but does not completely analyze it o
 
 We conduct all our work with animals following approved [IACUC protocols](https://www.weizmann.ac.il/pages/animal-research).
 
+At the end of fabulous article about [animal experiments in neuroscience](https://nautil.us/are-animal-experiments-justified-237393/) Greg Guitchounts (A scientist and a friend) writes:
 
+"*As for GRat66, it is not likely she will encounter a whole lot of physical pain in her lifetime, but neither will she experience freedom, the joy of parenting, or bonding with a mate. The opiate, lidocaine, and isoflurane all serve to keep her from facing the horrors of past vivisections. And yet, the whole ordeal must be a nightmare to her. A cumbersome piece of plastic has replaced the skin on the top of her head. She can’t see it, so in the first day after the surgery, whenever she moved too close to the water spout, she bumped up against it with her implant, unable to figure out why something was preventing her from running forward as she intended. She acclimated to it soon enough, and then, after about a week, the recordings began. For the rat, this meant that there was now a thin wire snaking up out of the electronics on her head, tethering her to a computer much like a string connects a child’s hand to a balloon.*
 
+*Currently, GRat66 has shelter, food, plenty of peanut butter, and not even an inkling of what it’s like to live out in a “real world” full of predators who might eat her at any moment. After the recording, she will have a peaceful few months while I analyze her data. At the end, though, I will need one last thing from GRat66, to verify if the experiment was successful. That thing is her brain, and I will kill her for it.*"
 
+Several lines of research in our lab do not involve animal experimentation (e.g. deep learning algorithm development and neural network simulations). But in pursuing the lab's main interest to understand the physiological basis of syntax we conduct in-vivo experiments and harm animals. It is commonplace to write (in papers and grants) that we 'sacrifice' animals, or even more impersonal, that animals 'were sacrificed'. But I prefer the old papers' direct honesty - we kill. And before we kill, we confine animals to living in a cage, to be socially isolated, and sometimes to be tethered to a neural recording system for weeks and months.
 
+It goes without saying that all procedures in animal experiments are approved by the IACUC committee and that all lab members must complete a **(tbd link)** mandated course of training prior to engaging in these activities. Beyond that, we follow the (constantly evolving) guidelines:
+
+* We are cognizant of the ethical issues in our work. We discuss it. We live it.
+* All lab members that are approved to work with animals must also be acquainted with **(tbd link)**our procedures to identify animal distress and suffering and to help animals when needed.
+* In planning our experimental setups we make sure to design the means to monitor the animals' well-being (via cameras, temperature and humidity sensors, digital scales, etc'). 
+* In planning experiments, as well as when carrying them, we are accompanied by a veterinarian. The vet consults lab members and also has the authority to stop experiments. Together with the vet, we work on reducing the numbers of animals we use to the absolute required minimum.
+* Each experimenter is the lead responsibility holder for animals in longitudinal experimental setups. If this lab member is not the lead role in the project then responsibility also lies with the lead role person. Together with the PI, they hold the responsibility to keep a detailed tracking of the animals during recovery from surgeries and throughout longitudinal experiments.
+* We make sure to publish on data that we collected. We truly believe that the harm we cause to animals is justified by the benefit we produce for the world. Not publishing on animal physiology and/or behavior data goes directly against this justification.
 
 ## Lab Resources
 
