@@ -10,7 +10,7 @@ This page is under construction ..
 * General Policies
 
 ## Welcome
-Welcome new and seasoned members of the Neural Syntax Lab (more boingly known as the Cohen lab) at the Weizmann Institute of Science! We are happy to have you on board and in our team. We hope that your time in the lab will be an amazing experience, that you will learn many new skills, grow as a scientist, and make friends and good memories.
+Welcome new and seasoned members of the Neural Syntax Lab (more boringly known as the Cohen lab) at the Weizmann Institute of Science! We are happy to have you on board and in our team. We hope that your time in the lab will be an amazing experience, that you will learn many new skills, grow as a scientist, and make friends and good memories.
 
 This manual is (heavily) inspired by the wonderful [Mariam Aly](https://www.alylab.org/).
 
@@ -29,14 +29,14 @@ Science is hard. It can be stressful. But it's also fun and rewarding. In our la
 * Be responsible to claims that you make about your research. This is true in papers, talks, posters, and even casual discussions. Sooner than you think you will be the world's most knowledgable person in your line of study. People will take you very seriously. Let that sink in. 
 * We all want to get papers published and do great things. But we do this honestly. It is never ok to plagiarize, tamper with data, make up data, omit data, or fudge results in any way. Science is about finding out the truth, and null results and unexpected results are still important. This can’t be emphasized enough: no academic misconduct! None! Not ever!
 * If you do make a mistake, you should definitely tell your collaborators (if they have already seen the results, and especially if the paper is being written up, is already submitted, or already accepted). We admit our mistakes, and then we correct them and move on.
-* If you fail in a task or are simply stuck on a problem, I dare you to try us and see what a supportinve team can do. Science can be intense and sometimes feels like a competition. In truth, it sometimes is. But not among our team members. Hiding failure from lab members, or the PI, is a sure route to mediocracy. It means that we are weak as a team.
+* If you fail in a task or are simply stuck on a problem, I dare you to try us and see what a supportive team can do. Science can be intense and sometimes feels like a competition. In truth, it sometimes is. But not among our team members. Hiding failure from lab members, or the PI, is a sure route to mediocracy. It means that we are weak as a team.
 * Be a leader. See the good in others and foster it. If lab members show interest in joining your project, be open, consult with Yarden if needed. Very few projects are done in isolation anyway :) 
-* Be a follower. Let yourself be inspired by other lab members and grow. Taking part in others' projects promote sinnergy and there is no conservation laws when it comes to credit. 
+* Be a follower. Let yourself be inspired by other lab members and grow. Taking part in others' projects promote synergy and there is no conservation laws when it comes to credit. 
 * Be a teacher. When the opportunity presents itself, selflessly give knowledge and instructions. Support your lab-mates, especially when they struggle. It comes around. 
 * If you’re struggling, tell someone (definitely Yarden). Your health and happiness come first. The lab looks out for the well-being of all its members. We are here to help. It’s ok to go through hard patches (we all do), but you shouldn’t feel shy about asking for help or just venting.
 * Respect your fellow lab-mates. Respect their strengths and weaknesses, respect their desire for quiet if they need it, and for support and a kind ear when they need that. Respect their personality and way of life.
 * If there is any tension or hostility in the lab, something has to be done about it immediately. We strive for a lab environment that is comfortable for all. It helps us succeed and it needs to be a basic certainty in our micro-society. Disrespect, malintent, or rudeness will not be tolerated in the lab. If you feel that you need to confront a lab-mate, tell Yarden first. In any case, tell Yarden.
-* If you have a problem with Yarden and are comfortable telling him about it, do! If you aren’t comfortable, then tell the another member of the department of Brain Sciences (for more serious issues), preferrably the head of the department.
+* If you have a problem with Yarden and are comfortable telling him about it, do! If you aren’t comfortable, then tell the another member of the department of Brain Sciences (for more serious issues), preferably the head of the department.
 * Stay up to date on the latest research, by using RSS feeds and/or getting journal table of contents. Also consider following scientists in the field on Twitter
 * Have a life outside of the lab. Join lab social activities. Plan them if you wish :) But also disengage, take care of your mental and physical health, and don’t ever feel bad for taking time off work.
 
@@ -82,9 +82,9 @@ As a scientist in training you are expected to:
 * Present your work at departmental events, at other labs (if invited), and at conferences. 
 * Apply for grants and awards if those are available. It’s a valuable experience, and best to get it
 early.
-* Around the 3rd year of the PhD (If you start after your MSc) start thinking about your next career moves. A PhD training in our multidicsiplinary lab is guaranteed to equip you with skills that are highly sought after in many places. Talk with Yarden and plan.  
-* You are responsible to meet your training-related deadlines. Don;t expect Yarden to remember :)
-* Prioritize time for research. Coursework and Traing are important, but ultimately your research gets you your PhD and prepares you for the next stage of your career.
+* Around the 3rd year of the PhD (If you start after your MSc) start thinking about your next career moves. A PhD training in our multidisciplinary lab is guaranteed to equip you with skills that are highly sought after in many places. Talk with Yarden and plan.  
+* You are responsible to meet your training-related deadlines. Don't expect Yarden to remember :)
+* Prioritize time for research. Coursework and Training are important, but ultimately your research gets you your PhD and prepares you for the next stage of your career.
 
 **Research Assistant \ Lab Manager**
 
@@ -109,9 +109,9 @@ We understand that lack of communication, stress, and various interpersonal diff
 
 **Taking Photos, Audio recording, and Videos**
 
-Do not take pictures, film, or record audio of lab members without their concent. Doing so will hurt the safe environment we're building. *Note* that recording birdsong may capture speaking humans too.
+Do not take pictures, film, or record audio of lab members without their consent. Doing so will hurt the safe environment we're building. *Note* that recording birdsong may capture speaking humans too.
 
-Even if you have the lab member's permission, do not share such materials online without Yarden's concent. These may contain proprietry or confidencial materials. 
+Even if you have the lab member's permission, do not share such materials online without Yarden's consent. These may contain proprietary or confidential materials. 
 
 Definitely don't share photos or videos of animals, in any state, without explicit approval by Yarden given to each item.
 
@@ -133,9 +133,9 @@ Reproducible research starts with a well-organized and thorough lab notebook. Wh
 
 When writing code make sure that it is well documented. We all know what it’s like to sit down, quickly write a bunch of code to run an analysis without taking time to comment it, and then having no idea what we did a few months down the road. Comment your code so that every step is understandable by an outsider.
 
-Eventually, when publishing, we will not only publish the data but also the processing pipeline that makes the results robustly reproducible. Having a densely-detailed notebook will acertain that you will be able to publish this pipline. In most or all cases this should be done through the [lab github](https://github.com/NeuralSyntaxLab). Therefore, you are strongly encouraged to develop projects as private github repositories, include data matrices, include analysis code, include figure code, and eventually include Jupyter notebook (where applicable) and manuscript files (when possible). This will allow making the repository public upon manuscript publication.
+Eventually, when publishing, we will not only publish the data but also the processing pipeline that makes the results robustly reproducible. Having a densely-detailed notebook will acertain that you will be able to publish this pipeline. In most or all cases this should be done through the [lab github](https://github.com/NeuralSyntaxLab). Therefore, you are strongly encouraged to develop projects as private github repositories, include data matrices, include analysis code, include figure code, and eventually include Jupyter notebook (where applicable) and manuscript files (when possible). This will allow making the repository public upon manuscript publication.
 
-Publishing analysis pipelines through github will allow other reserachers to not only reproduce your results but also to replicate them (or fail to replicate, which is as important) useing their own data. 
+Publishing analysis pipelines through github will allow other researchers to not only reproduce your results but also to replicate them (or fail to replicate, which is as important) using their own data. 
 
 *Note*: Raw data is not to be shared via github but through services like [figshare](https://figshare.com/) and [dryad](https://datadryad.org/stash). This data will be stored in our lab DropBox (see below).
 
@@ -144,9 +144,9 @@ Publishing analysis pipelines through github will allow other reserachers to not
 We follow the accepted community guidelines. Briefly stated:
 
 *Authorship credit should reflect the individual's contribution to the study. An author is considered anyone involved with initial research design, data collection and analysis, manuscript drafting, and final approval. However, the following do not necessarily qualify for authorship: providing funding or resources, mentorship, or contributing research but not helping with the publication itself. All authors on a manuscript, most prominently the primary author(s), assume responsibility for its content.*
-Every project in the lab has a main person, most commonly a student or a postdoc, that can expect being a first author on the main paper resulting from the project. This will be somehting Yarden will probably say explicitely at least once when the project starts (often more than once since he tends to repeat himself). That person will have a lead role in the project. If and when more people join a project, are there from the beginning, or contribute briefly (but significantly), these people may merit middle authorship. This will be discussed openly with all parties and decided upon.
+Every project in the lab has a main person, most commonly a student or a postdoc, that can expect being a first author on the main paper resulting from the project. This will be something Yarden will probably say explicitly at least once when the project starts (often more than once since he tends to repeat himself). That person will have a lead role in the project. If and when more people join a project, are there from the beginning, or contribute briefly (but significantly), these people may merit middle authorship. This will be discussed openly with all parties and decided upon.
 
-When doubt and disagreent arise, the PI has the final word in deciding about authorship.
+When doubt and disagreement arise, the PI has the final word in deciding about authorship.
 
 In some cases, when lead-role students or postdocs hand their project to someone else it will likely mean that they also hand their first authorship. In case by case basis it may be merited to consider co-first authorship. 
 
