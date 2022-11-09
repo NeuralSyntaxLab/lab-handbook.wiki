@@ -3,8 +3,8 @@ This page is under construction ..
 # Cohen Lab (the Neural Syntax Lab) Manual.
 
 ## Table of Contents
-* Welcome
-* Expectations and Responsibilities
+* [Welcome](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Manual#welcome)
+* [Expectations and Responsibilities](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Manual#welcome)
 * Code of Conduct
 * Lab Resources
 * General Policies
