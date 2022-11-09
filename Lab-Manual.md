@@ -4,10 +4,10 @@ This page is under construction ..
 
 ## Table of Contents
 * [Welcome](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Manual#welcome)
-* [Expectations and Responsibilities](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Manual#welcome)
-* Code of Conduct
-* Lab Resources
-* General Policies
+* [Expectations and Responsibilities](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Manual#expectations-and-responsibilities)
+* [Code of Conduct](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Manual#code-of-conduct)
+* [Lab Resources](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Manual#lab-resources)
+* [General Policies](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Manual#general-policies)
 
 ## Welcome
 Welcome new and seasoned members of the Neural Syntax Lab (more boringly known as the Cohen lab) at the Weizmann Institute of Science! We are happy to have you on board and in our team. We hope that your time in the lab will be an amazing experience, that you will learn many new skills, grow as a scientist, and make friends and good memories.
