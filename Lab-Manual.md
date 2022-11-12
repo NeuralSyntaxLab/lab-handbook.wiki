@@ -171,7 +171,7 @@ Several lines of research in our lab do not involve animal experimentation (e.g.
 It goes without saying that all procedures in animal experiments are approved by the IACUC committee and that all lab members must complete a **(tbd link)** mandated course of training prior to engaging in these activities. Beyond that, we follow the (constantly evolving) guidelines:
 
 * We are cognizant of the ethical issues in our work. We discuss it. We live it.
-* All lab members that are approved to work with animals must also be acquainted with **(tbd link)**our procedures to identify animal distress and suffering and to help animals when needed.
+* All lab members that are approved to work with animals must also be acquainted with [our procedures](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Operations-and-Procedures#bird-care-in-the-lab) to identify animal distress and suffering and to help animals when needed.
 * In planning our experimental setups we make sure to design the means to monitor the animals' well-being (via cameras, temperature and humidity sensors, digital scales, etc'). 
 * In planning experiments, as well as when carrying them, we are accompanied by a veterinarian. The vet consults lab members and also has the authority to stop experiments. Together with the vet, we work on reducing the numbers of animals we use to the absolute required minimum.
 * Each experimenter is the lead responsibility holder for animals in longitudinal experimental setups. If this lab member is not the lead role in the project then responsibility also lies with the lead role person. Together with the PI, they hold the responsibility to keep a detailed tracking of the animals during recovery from surgeries and throughout longitudinal experiments.
