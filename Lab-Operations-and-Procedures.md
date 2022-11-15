@@ -55,6 +55,10 @@ If Quatricide PV is used to clean implements, staff must make sure that they are
 # WIS computing resources
 
 ## StorWIS
+StroWIS allows backing up files.
+This is a slow service. It is not recommended to use it for daily activities.
+Still, this is the place to keep a backup of all our data and deliverable for published work.
+To connect mount `smb://isi.storwis.weizmann.ac.il`
 
 ## WEXAC
 ### Hardeware
