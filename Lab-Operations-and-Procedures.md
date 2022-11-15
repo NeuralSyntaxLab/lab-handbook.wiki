@@ -61,7 +61,7 @@ If Quatricide PV is used to clean implements, staff must make sure that they are
 The lab owns a compute node with 4 GPUs (PowerEdge R750XA Server with 2 X Intel Xeon Platinum 8358 & 4 X NVIDIA Ampere A10)
 ### Intorduction
 To submit a gpu job you need your bsub command to contain:
-'bsub -q gsla-gpu -gpu num=1:j_exclusive=yes'
+`bsub -q gsla-gpu -gpu num=1:j_exclusive=yes`
  
 -q gsla-gpu the queue you need to use.
 num can be 1-4.
