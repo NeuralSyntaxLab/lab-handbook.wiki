@@ -2,7 +2,7 @@ Operations and procedures in our lab are curated in two complementary ways:
 * General protocols that we all share are fully described in this document as sub headings.
 * Protocols that are changing per project, per user, or in time (e.g. annually), and protocols that are very technical and lengthy will be curated in the **code** section and will be briefly mentioned and linked to here.   
 ---
-## Bird care in the lab
+# Bird care in the lab
 *Originaly created by Dr. Sanne Moorman* and slightly adapted for our operations.
 
 As long as you have bird(s) in the lab, you are the one responsible for their care. This includes checking on your birds twice daily for general signs of good health, and making sure the birds have ad libitum access to food, water, grit, cuttle bone and the cage is clean and has a perch. Also check the temperature, humidity and lights (try to notice if the lights are on or off at a weird hour; they should be on between 14 hours/day for zebra finches and on a yearly cycle for canaries). Make sure you know how to verify that the light cycle for canaries is working properly. If the birds don't need any specific care (such as post-operative), you can ask other lab members or aviary personnel to check on your birds in the weekends and holidays. Upon your return to the lab, always double-check what they wrote when they signed off your health charts, and communicate well about when you need them to take over your bird care.
@@ -51,5 +51,9 @@ Zebra finches should be given social exposure to conspecifics by opening chamber
 * The cage itself is washed and sterilized every 22 weeks, or as soon as it becomes visibly dirty, whichever comes first (put on dirty rack in aviary). At the time of cage sterilization, sound-proof foam (if used) should be removed, vacuumed and sprayed with quatricide and left to dry, or replaced if it is visibly dirty. The interior plastic walls of the sound chamber itself should be washed with quatricide.
 If Quatricide PV is used to clean implements, staff must make sure that they are well rinsed (3 rinses), as we assume that trace amounts of Quatricide PV could be harmful to the birds.
 
-## Online resources
+---
+
+
+---
+# Online resources
 * [The Open Lab Book](https://theolb.readthedocs.io/en/latest/) has many wet-lab protocols and references to their creators.
