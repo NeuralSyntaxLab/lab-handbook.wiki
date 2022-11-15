@@ -52,7 +52,53 @@ Zebra finches should be given social exposure to conspecifics by opening chamber
 If Quatricide PV is used to clean implements, staff must make sure that they are well rinsed (3 rinses), as we assume that trace amounts of Quatricide PV could be harmful to the birds.
 
 ---
+# WIS computing resources
 
+## StorWIS
+
+## WEXAC
+### Hardeware
+The lab owns a compute node with 4 GPUs (PowerEdge R750XA Server with 2 X Intel Xeon Platinum 8358 & 4 X NVIDIA Ampere A10)
+### Intorduction
+To submit a gpu job you need your bsub command to contain:
+'bsub -q gsla-gpu -gpu num=1:j_exclusive=yes'
+ 
+-q gsla-gpu the queue you need to use.
+num can be 1-4.
+j_exclusive yes or no.
+ 
+Example of full bsub command, use pytorch container with gpu :
+bsub -q gsla-gpu -gpu num=1:j_exclusive=yes:gmem=20G -app nvidia-gpu -env LSB_CONTAINER_IMAGE=nvcr.io/nvidia/pytorch:20.12-py3 -R rusage[mem=300000] -R affinity[thread*30] -oo out.txt -eo err.txt echo "hi"
+ 
+Explain:
+Gpu parameters, use 1 exclusive gpu with 20G memory: num=1:j_exclusive=yes:gmem=20G              
+Doker parametrs: -app nvidia-gpu -env LSB_CONTAINER_IMAGE=nvcr.io/nvidia/pytorch:20.12-py3
+Cpu parameters: -R rusage[mem=300000] -R affinity[thread*30]
+Output files: -oo out.txt -eo err.txt
+Command to run: echo "hi"
+ 
+Please check the following link for more information:
+Quick references
+http://www.weizmann.ac.il/DIS/sites/DIS/files/uploads/it/lsf_quick_reference.pdf
+https://www.weizmann.ac.il/WIT/high-performance-computing/wexac-quick-guide/general
+ 
+Wexac presentation
+http://www.weizmann.ac.il/DIS/sites/DIS/files/uploads/it/files/wexac_introduction.pdf
+Also, in end of page https://appsrv.wexac.weizmann.ac.il/   that contain WEXAC Application, you have links to wexac presentation video. In the ‘timestamps’ link  you have links to gpu and docker.
+ 
+For general information, navigate our web site:  http://www.weizmann.ac.il/hpc
+ 
+You can also join our WhatsApp channel:  https://chat.whatsapp.com/05qVVCCcR8v9234vit28gc
+ 
+Check the above, if you have any questions or problems send us an email to hpc@weizmann.ac.il
+  
+You also can contact me:
+Shlomit.afgin@weizmann.ac.il
+x- 3718
+
+### Working with Jupyter notebooks
+
+### Working with API
 
 ---
 # Online resources
