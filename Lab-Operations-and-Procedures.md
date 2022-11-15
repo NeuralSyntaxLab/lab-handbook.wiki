@@ -63,36 +63,36 @@ The lab owns a compute node with 4 GPUs (PowerEdge R750XA Server with 2 X Intel 
 To submit a gpu job you need your bsub command to contain:
 `bsub -q gsla-gpu -gpu num=1:j_exclusive=yes`
  
--q gsla-gpu the queue you need to use.
-num can be 1-4.
-j_exclusive yes or no.
+`-q gsla-gpu` the queue you need to use.
+`num` can be 1-4.
+`j_exclusive` yes or no.
  
 Example of full bsub command, use pytorch container with gpu :
-bsub -q gsla-gpu -gpu num=1:j_exclusive=yes:gmem=20G -app nvidia-gpu -env LSB_CONTAINER_IMAGE=nvcr.io/nvidia/pytorch:20.12-py3 -R rusage[mem=300000] -R affinity[thread*30] -oo out.txt -eo err.txt echo "hi"
+`bsub -q gsla-gpu -gpu num=1:j_exclusive=yes:gmem=20G -app nvidia-gpu -env LSB_CONTAINER_IMAGE=nvcr.io/nvidia/pytorch:20.12-py3 -R rusage[mem=300000] -R affinity[thread*30] -oo out.txt -eo err.txt echo "hi"`
  
 Explain:
-Gpu parameters, use 1 exclusive gpu with 20G memory: num=1:j_exclusive=yes:gmem=20G              
-Doker parametrs: -app nvidia-gpu -env LSB_CONTAINER_IMAGE=nvcr.io/nvidia/pytorch:20.12-py3
-Cpu parameters: -R rusage[mem=300000] -R affinity[thread*30]
-Output files: -oo out.txt -eo err.txt
-Command to run: echo "hi"
+Gpu parameters, use 1 exclusive gpu with 20G memory: `num=1:j_exclusive=yes:gmem=20G`              
+Docker parameters: `-app nvidia-gpu -env LSB_CONTAINER_IMAGE=nvcr.io/nvidia/pytorch:20.12-py3`
+CPU parameters: `-R rusage[mem=300000] -R affinity[thread*30]`
+Output files: `-oo out.txt -eo err.txt`
+Command to run: `echo "hi"`
  
 Please check the following link for more information:
-Quick references
-http://www.weizmann.ac.il/DIS/sites/DIS/files/uploads/it/lsf_quick_reference.pdf
-https://www.weizmann.ac.il/WIT/high-performance-computing/wexac-quick-guide/general
+Quick references:
+[http://www.weizmann.ac.il/DIS/sites/DIS/files/uploads/it/lsf_quick_reference.pdf](http://www.weizmann.ac.il/DIS/sites/DIS/files/uploads/it/lsf_quick_reference.pdf)
+[https://www.weizmann.ac.il/WIT/high-performance-computing/wexac-quick-guide/general](https://www.weizmann.ac.il/WIT/high-performance-computing/wexac-quick-guide/general)
  
 Wexac presentation
-http://www.weizmann.ac.il/DIS/sites/DIS/files/uploads/it/files/wexac_introduction.pdf
-Also, in end of page https://appsrv.wexac.weizmann.ac.il/   that contain WEXAC Application, you have links to wexac presentation video. In the ‘timestamps’ link  you have links to gpu and docker.
+[http://www.weizmann.ac.il/DIS/sites/DIS/files/uploads/it/files/wexac_introduction.pdf](http://www.weizmann.ac.il/DIS/sites/DIS/files/uploads/it/files/wexac_introduction.pdf)
+Also, in end of page https://appsrv.wexac.weizmann.ac.il/   that contain WEXAC Application, you have links to wexac presentation video. In the ‘timestamps’ link you have links to gpu and docker.
  
-For general information, navigate our web site:  http://www.weizmann.ac.il/hpc
+For general information, navigate our web site:  [http://www.weizmann.ac.il/hpc](http://www.weizmann.ac.il/hpc)
  
-You can also join our WhatsApp channel:  https://chat.whatsapp.com/05qVVCCcR8v9234vit28gc
+You can also join our WhatsApp channel:  [https://chat.whatsapp.com/05qVVCCcR8v9234vit28gc](https://chat.whatsapp.com/05qVVCCcR8v9234vit28gc)
  
 Check the above, if you have any questions or problems send us an email to hpc@weizmann.ac.il
   
-You also can contact me:
+You also can contact:
 Shlomit.afgin@weizmann.ac.il
 x- 3718
 
