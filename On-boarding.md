@@ -1,1 +1,2 @@
-tbd
+# Ethical use of animals.
+A three-step accreditation process is required to get a permit to work with animals at The Weizmann institute of science(WIS). To start the process, you will have to register for the "Laboratory animals at the Weizmann Institute of Science (course code20233063) course" this is done at the Feinberg graduate school(FGS) [portal](https://prodis.weizmann.ac.il/pls/htmldb/f?p=304:101), after registration in the [FGS moodle](https://feinberg.weizmann.ac.il/) you will have access to the course  
