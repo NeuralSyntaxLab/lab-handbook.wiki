@@ -41,7 +41,7 @@ To start the process, you must register for the ["Laboratory animals at the Weiz
  needs to be scheduled with the animal facility manager.
 
 ## Lab-specific online course
-completion of the following modules is required[^1]:
+completion of the following modules is required.[^1]:
 
  1. [ALAT 29: Birds (2018)](https://www.aalaslearninglibrary.org/app/library/course/4978).
  2. [Aseptic Technique for Rodent Survival Surgery](https://www.aalaslearninglibrary.org/app/library/course/2514).
