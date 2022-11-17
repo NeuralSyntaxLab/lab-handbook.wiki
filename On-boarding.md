@@ -15,7 +15,7 @@ A four-step process is required to get a permit to work with animals at The Weiz
   5. Occupational health and safety in the care and use of research animals
   6. Genetics and breeding colony management
   7. Husbandry
-this can be done in any order, with no time limit. After completion, you will have to send [Stav Lev](Stav.lev@weizmann.ac.il) a print screen of your transcript. Top right corner-> your name-> my transcript.
+this can be done in any order, with no time limit. After completion, you will have to send [Stav Lev](mailto:Stav.lev@weizmann.ac.il) a print screen of your transcript. Top right corner-> your name-> my transcript.
 
 2. procedure & pathology lab.
 
