@@ -1,7 +1,7 @@
 # Ethical use of animals.
 There are two main parts needed to work with animals in our lab, an animal working permit from The Weizmann institute of science(WIS) and completion of an online course, regardless of the WIS course.
 
-##WIS permit.
+## WIS permit.
 A four-step process is required to get the WIS permit:
  1. online course. 
  2. procedure & pathology lab. 
