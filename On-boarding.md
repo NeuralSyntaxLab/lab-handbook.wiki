@@ -11,8 +11,7 @@ A four-step process is required to get the WIS permit:
 To start the process, you must register for the ["Laboratory animals at the Weizmann Institute of Science (course code:20233063) course"](https://erez.weizmann.ac.il/pls/htmldb/f?p=186/30/13951542120015//NO//pid_/_pprev/14614_/_14341). This is done at the Feinberg graduate school(FGS) [portal](https://prodis.weizmann.ac.il/pls/htmldb/f?p=304:101), after registration in the FGS [moodle](https://feinberg.weizmann.ac.il/) you will have access to the course, the same process for all courses. 
 
 ### 1. Online course.
- Several PDF files will be available on the course's moodle page. To start the online course, you must register to the [AALAS learning library] 
- (https://www.aalaslearninglibrary.org/) with an access code available in the PDF file named course registration instructions file. The online course 
+ Several PDF files will be available on the course's moodle page. To start the online course, you must register to the [AALAS learning library](https://www.aalaslearninglibrary.org/) with an access code available in the PDF file named course registration instructions file. The online course 
  contains the following modules:
    1. Working with the IACUC.
    2. Working with the Laboratory mouse.
@@ -42,7 +41,7 @@ To start the process, you must register for the ["Laboratory animals at the Weiz
  needs to be scheduled with the animal facility manager.
 
 ## Lab-specific online course
-completion of several modules is required 
+completion of the following modules is required:
 
 
  
