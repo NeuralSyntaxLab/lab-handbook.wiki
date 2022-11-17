@@ -5,10 +5,9 @@ A four-step process is required to get a permit to work with animals at The Weiz
  3. multiple choice exam.
  4. tour at the animal facility.
 
- To start the process, you must register for the ["Laboratory animals at the Weizmann Institute of Science (course code:20233063) course"](https://erez.weizmann.ac.il/pls/htmldb/f?p=186/30/13951542120015//NO//pid_/_pprev/14614_/_14341). This is done at the Feinberg graduate school(FGS) [portal](https://prodis.weizmann.ac.il/pls/htmldb/f?p=304:101), after registration in the FGS [moodle](https://feinberg.weizmann.ac.il/) you will have access to the course, the same process for all courses. 
+To start the process, you must register for the ["Laboratory animals at the Weizmann Institute of Science (course code:20233063) course"](https://erez.weizmann.ac.il/pls/htmldb/f?p=186/30/13951542120015//NO//pid_/_pprev/14614_/_14341). This is done at the Feinberg graduate school(FGS) [portal](https://prodis.weizmann.ac.il/pls/htmldb/f?p=304:101), after registration in the FGS [moodle](https://feinberg.weizmann.ac.il/) you will have access to the course, the same process for all courses. 
 
-1. Online course.
-
+## 1. Online course.
  Several PDF files will be available on the course's moodle page. To start the online course, you must register to the [AALAS learning library] 
  (https://www.aalaslearninglibrary.org/) with an access code available in the PDF file named course registration instructions file. The online course 
  contains the following modules:
@@ -17,12 +16,13 @@ A four-step process is required to get a permit to work with animals at The Weiz
    3. Working with the Laboratory rat.
    4. Design and statistical analysis of laboratory animal studies.
    5. Occupational health and safety in the care and use of research animals.
-  6. Genetics and breeding colony management.
-  7. Husbandry.
+   6. Genetics and breeding colony management.
+   7. Husbandry.
 
-This can be done in any order, with no time limit. After completion, you will have to send [Stav Lev](mailto:Stav.lev@weizmann.ac.il) a print screen of your transcript. Top right corner-> your name-> my transcript.
+ This can be done in any order, with no time limit. After completion, you will have to send [Stav Lev](mailto:Stav.lev@weizmann.ac.il) a print screen of 
+ your transcript. Top right corner-> your name-> my transcript.
 
-2. procedure & pathology lab.
+## 2. procedure & pathology lab.
 
 
  
