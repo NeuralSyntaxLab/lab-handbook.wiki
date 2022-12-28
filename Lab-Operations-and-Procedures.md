@@ -1,3 +1,4 @@
+
 Operations and procedures in our lab are curated in two complementary ways:
 * General protocols that we all share are fully described in this document as sub headings.
 * Protocols that are changing per project, per user, or in time (e.g. annually), and protocols that are very technical and lengthy will be curated in the **code** section and will be briefly mentioned and linked to here.   
@@ -63,46 +64,42 @@ To connect mount `smb://isi.storwis.weizmann.ac.il`
 ## WEXAC
 ### Hardeware
 The lab owns a compute node with 4 GPUs (PowerEdge R750XA Server with 2 X Intel Xeon Platinum 8358 & 4 X NVIDIA Ampere A10)
-### Intorduction
-To submit a gpu job you need your bsub command to contain:
-`bsub -q gsla-gpu -gpu num=1:j_exclusive=yes`
- 
-`-q gsla-gpu` the queue you need to use.
-`num` can be 1-4.
-`j_exclusive` yes or no.
- 
-Example of full bsub command, use pytorch container with gpu :
-`bsub -q gsla-gpu -gpu num=1:j_exclusive=yes:gmem=20G -app nvidia-gpu -env LSB_CONTAINER_IMAGE=nvcr.io/nvidia/pytorch:20.12-py3 -R rusage[mem=300000] -R affinity[thread*30] -oo out.txt -eo err.txt echo "hi"`
- 
-Explain:
-Gpu parameters, use 1 exclusive gpu with 20G memory: `num=1:j_exclusive=yes:gmem=20G`              
-Docker parameters: `-app nvidia-gpu -env LSB_CONTAINER_IMAGE=nvcr.io/nvidia/pytorch:20.12-py3`
-CPU parameters: `-R rusage[mem=300000] -R affinity[thread*30]`
-Output files: `-oo out.txt -eo err.txt`
-Command to run: `echo "hi"`
- 
+> [This open document](https://paper.dropbox.com/doc/Working-in-WAIC--BvuZ80vJqWyd3u_8zD2rBuk_Ag-ab6XDkhtm2V2zqt42ykmA#:uid=780812085531233133160523&h2) has a more complete and detailed information. It is also updated by many users. This manual manual is the place to provide some more concise or lab-specific guides for our way of working with WEXAC.
+### First Connection
+> ❕ In order to connect to Wexac servers, you should be connected to weizmann's inner network, either by being in the institute, or using the [VPN](https://www.weizmann.ac.il/WIT/network-services-campus-internet/remote-access/vpn).
+1. Download and install [MobaXterm](https://mobaxterm.mobatek.net/download-home-edition.html)
+	- This programs allow to connect to remote servers (using ssh or other protocols).
+2. After installing, open it and click on the "Session" button:
+![image](https://user-images.githubusercontent.com/19908942/209854676-74feed0d-2ce5-4177-9c4c-d23f2af5868e.png)
+3. Choose "SSH".
+4. For remote host fill `gaccess03.wexac.weizmann.ac.il`, tick the 'specify username' checkbox and specify your username.
+5. Click 'OK, and your'e connected!
+6. Your home folder should be created automatically under `/home/labs/yardenc/<your_username>`
+### Workflow
+> ❕ In order to connect to Wexac servers, you should be connected to weizmann's inner network, either by being in the institute, or using the [VPN](https://www.weizmann.ac.il/WIT/network-services-campus-internet/remote-access/vpn).
+
+Because we have our own private server, there is no need to use LSF (the task scheduling system). Instead, we can use our server directly (like running on a normal unix machine).
+It is still possible to use LSF throught the bsub command for the public queues. For guides on using it I recommend [this paper](https://paper.dropbox.com/doc/Working-in-WAIC--BvuZ80vJqWyd3u_8zD2rBuk_Ag-ab6XDkhtm2V2zqt42ykmA#:uid=587511013478669504938403&h2=Jobs-Scheduler-(LSF)).
+#### IDE (writing code in the server)
+It is possible to connect an IDE to the remote server and write, run and even debug from the comfort of your GUI. 
+I recommend VS code. For pycharm and others - [this link](https://paper.dropbox.com/doc/Working-in-WAIC--BvuZ80vJqWyd3u_8zD2rBuk_Ag-ab6XDkhtm2V2zqt42ykmA#:uid=780812085531233133160523&h2=IDEs) is very usefull. 
+
+### Other resources
 Please check the following link for more information:
-Quick references:
+* [A collective guide of some labs](https://paper.dropbox.com/doc/Working-in-WAIC--BvuZ80vJqWyd3u_8zD2rBuk_Ag-ab6XDkhtm2V2zqt42ykmA#:uid=780812085531233133160523&h2)
+* Quick references:
 [http://www.weizmann.ac.il/DIS/sites/DIS/files/uploads/it/lsf_quick_reference.pdf](http://www.weizmann.ac.il/DIS/sites/DIS/files/uploads/it/lsf_quick_reference.pdf)
 [https://www.weizmann.ac.il/WIT/high-performance-computing/wexac-quick-guide/general](https://www.weizmann.ac.il/WIT/high-performance-computing/wexac-quick-guide/general)
- 
-Wexac presentation
+ * Wexac presentation
 [http://www.weizmann.ac.il/DIS/sites/DIS/files/uploads/it/files/wexac_introduction.pdf](http://www.weizmann.ac.il/DIS/sites/DIS/files/uploads/it/files/wexac_introduction.pdf)
 Also, in end of page https://appsrv.wexac.weizmann.ac.il/   that contain WEXAC Application, you have links to wexac presentation video. In the ‘timestamps’ link you have links to gpu and docker.
- 
-For general information, navigate our web site:  [http://www.weizmann.ac.il/hpc](http://www.weizmann.ac.il/hpc)
- 
-You can also join our WhatsApp channel:  [https://chat.whatsapp.com/05qVVCCcR8v9234vit28gc](https://chat.whatsapp.com/05qVVCCcR8v9234vit28gc)
+ * For general information, navigate our web site:  [http://www.weizmann.ac.il/hpc](http://www.weizmann.ac.il/hpc)
+ * You can also join our WhatsApp channel:  [https://chat.whatsapp.com/05qVVCCcR8v9234vit28gc](https://chat.whatsapp.com/05qVVCCcR8v9234vit28gc)
  
 Check the above, if you have any questions or problems send us an email to hpc@weizmann.ac.il
-  
 You also can contact:
 Shlomit.afgin@weizmann.ac.il
 x- 3718
-
-### Working with Jupyter notebooks
-
-### Working with API
 
 ---
 # Online resources
