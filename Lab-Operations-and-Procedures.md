@@ -102,10 +102,9 @@ It is possible to connect an IDE to the remote server and write, run and even de
 	- Remote Explorer
 4.  Open the command palette by pressing Ctrl+Shift+P, search for the command Remote-SSH: Open SSH Configuration File..., press enter to execute, select the top-most option from the prompted list  (should be C:\Users\$PC_user$\.ssh) and paste the contents of the following (replacing `<username>` with your username):
 ```
-Host gaccess03.wexac.weizmann.ac.il
+Host cohenLabServer
 	HostName gaccess03.wexac.weizmann.ac.il
 	User <username>
-	ProxyCommand ssh -t -W %h:%p -q <username>@gaccess03.wexac.weizmann.ac.il
 ```
 > ❗ From this point you will need to be connected to the weizmann network or the VPN.
 5. Open the command palette by pressing Ctrl+Shift+P, search for the command  Remote-SSH: Connect Current Window to Host... press enter to execute, select the the server you wish to connect to from the prompted list.
