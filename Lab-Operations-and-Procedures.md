@@ -64,7 +64,7 @@ To connect mount `smb://isi.storwis.weizmann.ac.il`
 ## WEXAC
 ### Hardeware
 The lab owns a compute node with 4 GPUs (PowerEdge R750XA Server with 2 X Intel Xeon Platinum 8358 & 4 X NVIDIA Ampere A10)
-> [This open document](https://paper.dropbox.com/doc/Working-in-WAIC--BvuZ80vJqWyd3u_8zD2rBuk_Ag-ab6XDkhtm2V2zqt42ykmA#:uid=780812085531233133160523&h2) has a more complete and detailed information. It is also updated by many users. This manual manual is the place to provide some more concise or lab-specific guides for our way of working with WEXAC.
+> [This open document](https://paper.dropbox.com/doc/Working-in-WAIC--BvuZ80vJqWyd3u_8zD2rBuk_Ag-ab6XDkhtm2V2zqt42ykmA#:uid=780812085531233133160523&h2) has a more complete and detailed information. It is also updated by many users. This manual is the place to provide some more concise or lab-specific guides for our way of working with WEXAC.
 ### First Connection
 > ❕ In order to connect to Wexac servers, you should be connected to weizmann's inner network, either by being in the institute, or using the [VPN](https://www.weizmann.ac.il/WIT/network-services-campus-internet/remote-access/vpn).
 1. Download and install [MobaXterm](https://mobaxterm.mobatek.net/download-home-edition.html)
