@@ -194,10 +194,10 @@ The [lab handbook](https://github.com/NeuralSyntaxLab/lab-handbook) GitHub repo 
 
 The *code* section of the lab handbook repository is where we store protocol and procedure documents. Some procedures (e.g. the procedure for preparing 8% PFA) or documents (e.g. the annual safety program) are shared by all lab members. Making changes to such documents is done via pull requests. Additionally, lab members can store multiple versions of some procedures. For example, we may have slightly different surgical techniques (e.g. choosing different head angles for injections). When updating your personal versions please use meaningful commit descriptions. Please use pull requests when suggesting others to update their procedures.  
 
-The lab Wiki is probably the resource you're currently using to read or edit this manual. The lab Wiki lives in the [lab handbook](https://github.com/NeuralSyntaxLab/lab-handbook) repo. The Wiki is where we keep general procedures and knowledge that should not be changed cvery often (or at all).
+The lab Wiki is probably the resource you're currently using to read or edit this manual. The lab Wiki lives in the [lab handbook](https://github.com/NeuralSyntaxLab/lab-handbook) repo. The Wiki is where we keep general procedures and knowledge that should not be changed very often (or at all).
 
 The Wiki should serve as the nexus through which we can access all lab knowledge - from basic onboarding to directives and protocols. To avoid changing the Wiki (e.g. every year when a new safety plan is made) we keep the Wiki stable and only link to the changing protocol and procedure documents.
-  
+
 ### DropBox - Active Data
 ### StorWIS - Inactive Data and Backup
 ### Quartzy - Acquisition
