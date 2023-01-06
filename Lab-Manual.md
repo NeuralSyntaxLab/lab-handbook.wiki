@@ -168,7 +168,7 @@ At the end of a fabulous article about [animal experiments in neuroscience](http
 
 Several lines of research in our lab do not involve animal experimentation (e.g. deep learning algorithm development and neural network simulations). But in pursuing the lab's main interest to understand the physiological basis of syntax we conduct in-vivo experiments and harm animals. It is commonplace to write (in papers and grants) that we 'sacrifice' animals, or even more impersonal, that animals 'were sacrificed'. But I prefer the old papers' direct honesty - we kill. And before we kill, we confine animals to living in a cage, to be socially isolated, and sometimes to be tethered to a neural recording system for weeks and months.
 
-It goes without saying that all procedures in animal experiments are approved by the IACUC committee and that all lab members must complete a **(tbd link)** mandated course of training prior to engaging in these activities. Beyond that, we follow the (constantly evolving) guidelines:
+It goes without saying that all procedures in animal experiments are approved by the IACUC committee and that all lab members must complete [mandated courses](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/On-boarding#obtaining-a-wis-permit) of training prior to engaging in these activities. Beyond that, we follow the (constantly evolving) guidelines:
 
 * We are cognizant of the ethical issues in our work. We discuss it. We live it.
 * All lab members that are approved to work with animals must also be acquainted with [our procedures](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Operations-and-Procedures#bird-care-in-the-lab) to identify animal distress and suffering and to help animals when needed.
@@ -177,7 +177,50 @@ It goes without saying that all procedures in animal experiments are approved by
 * Each experimenter is the lead responsibility holder for animals in longitudinal experimental setups. If this lab member is not the lead role in the project then responsibility also lies with the lead role person. Together with the PI, they hold the responsibility to keep a detailed tracking of the animals during recovery from surgeries and throughout longitudinal experiments.
 * We make sure to publish on data that we collected. We truly believe that the harm we cause to animals is justified by the benefit we produce for the world. Not publishing on animal physiology and/or behavior data goes directly against this justification.
 
-## Lab Resources
+## Online Lab Resources
+We use multiple online resources for our everyday work:
+### EverNote - Projects and Notebooks
+We have a 
+### Slack - Communication
+### GitHub - Code, Procedures, Projects
+We have a [GitHub organization](https://github.com/NeuralSyntaxLab). In our *Neural Syntax Lab* organization we host repositories of (mostly) four different types:
+* Personal repositories: Personal repositories can include whatever code or documents that lab members work on and wish to use git for version control. Personal repositories must be private (only approved collaborators have access). Private repositories are created via an option that must be chosen when starting them.  
+* Forked repositories: Packages of code that we fork from other github users and adapt to our needs. These are public repositories that we keep in our organization because we wish to keep track of what we all use in pipelines that are shared among multiple projects.
+* Project repositories: We strive for excellence in transparent reproducible science. To this end, whenever possible, we develop projects as private github repositories, include data matrices, include analysis code, include figure code, and eventually include Jupyter notebooks (where applicable) and manuscript files (when possible). This will allow making the repository public upon manuscript publication. Making such data and code public must be approved by Yarden.
+* Code packages for general use: We create public repositories to share code with the world. Before making any such package available to anyone (by making it a public repo), you must make sure the code is well-documented and flawless (we really don't want to share buggy code). Have several other lab members check your code. Ask Yarden for help if you're not sure (about either code or documentation).
+
+### Wiki and Handbook - Lab knowledge
+The [lab handbook](https://github.com/NeuralSyntaxLab/lab-handbook) GitHub repo is where we store the lab's knowledge base. This is where you go where you need to read, write, or update a protocol or procedure for any lab work.
+
+The *code* section of the lab handbook repository is where we store protocol and procedure documents. Some procedures (e.g. the procedure for preparing 8% PFA) or documents (e.g. the annual safety program) are shared by all lab members. Making changes to such documents is done via pull requests. Additionally, lab members can store multiple versions of some procedures. For example, we may have slightly different surgical techniques (e.g. choosing different head angles for injections). When updating your personal versions please use meaningful commit descriptions. Please use pull requests when suggesting others to update their procedures.  
+
+The lab Wiki is probably the resource you're currently using to read or edit this manual. The lab Wiki lives in the [lab handbook](https://github.com/NeuralSyntaxLab/lab-handbook) repo. The Wiki is where we keep general procedures and knowledge that should not be changed cvery often (or at all).
+
+The Wiki should serve as the nexus through which we can access all lab knowledge - from basic onboarding to directives and protocols. To avoid changing the Wiki (e.g. every year when a new safety plan is made) we keep the Wiki stable and only link to the changing protocol and procedure documents.
+  
+### DropBox - Active Data
+### StorWIS - Inactive Data and Backup
+### Quartzy - Acquisition
 
 ## General Policies
+
+### Working hours
+### Working locations
+### Meetings
+**Lab Meeting**
+**Personal Meetings**
+
+### Deadlines
+
+### Presentations
+
+### Recommendation Letters
+
+### Open Science
+
+### Purchasing
+
+
+
+
 
