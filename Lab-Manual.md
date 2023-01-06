@@ -6,7 +6,7 @@ This page is under construction ..
 * [Welcome](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Manual#welcome)
 * [Expectations and Responsibilities](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Manual#expectations-and-responsibilities)
 * [Code of Conduct](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Manual#code-of-conduct)
-* [Lab Resources](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Manual#lab-resources)
+* [Lab Resources](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Manual#online-lab-resources)
 * [General Policies](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Manual#general-policies)
 
 ## Welcome
