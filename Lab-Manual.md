@@ -198,8 +198,8 @@ Ask other lab members and Yarden to show you some examples. A lab notebook title
 We have a [slack subscription](NeuralSyntaxLab.slack.com). Slack makes conversations and communications easy. We use Slack for two main purposes:
 * Chats: To keep chatter to whereever it's needed we use DMs in Slack.
 * Topic channels: We already have a #general and a #random channels and all lab members are free to open whatever topic channels (including ad-hoc like the #lab_opening_festivities channel). These channels are used for discussions and sharing ad-hoc data, code, etc'. **Remember:** our subsciption is free and 3-month old data is deleted. To keep organized work, data, etc' use EverNote.  
-* **We do not use Slack for lab notebook!**
-We find Slack to be to disorganized for the purpose of documenting our work. Also, Slack allows collaborators and mentors to create a mess in a Slack channel when this channel is used as an organized notebook. Thus, we use Slack for communication only.
+* **We do not use Slack for lab notebooks!**
+We find Slack to be too disorganized for the purpose of documenting our work. Also, Slack allows collaborators and mentors to create a mess in a Slack channel when this channel is used as an organized notebook. Thus, we use Slack for communication only.
 
 ### GitHub - Code, Procedures, Projects
 We have a [GitHub organization](https://github.com/NeuralSyntaxLab). In our *Neural Syntax Lab* organization we host repositories of (mostly) four different types:
