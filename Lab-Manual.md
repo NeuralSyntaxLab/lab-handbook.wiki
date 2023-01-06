@@ -182,8 +182,10 @@ We use multiple online resources for our everyday work:
 ### EverNote - Projects and Notebooks
 We document our work using EverNote. This tools allows a lot of flexibility and can be accessed from any device (phone, tablet, PC).
 We chose this tool after some discussion but this choice is not written in stone. Please feel free to bring better tools to Yarden's attention. Yarden will initiate a lab discussion to assess new options happily.
+
 **Getting an account**
 We purchase annual subscriptions and add lab members as users of our Team account. When starting as a new member please come to Yarden or a lab manager to make sure you get your account. If you already have a private account you can easily migrate notebooks to the new account.
+
 **Using Evernote**
 There are many things that can be done in EverNote but two are very important because they are the heart and soul of our scientific work:
 * Lab notebooks: A good lab notebook is one of the critical items that makes a great scientist. You can open many notebooks in EverNote but one should be your lab notebook. To open a lab notebook you first need to create a space and call it 'YourName_space' (e.g. Yarden_Cohen_space). Then, open a notebook in that space and call it 'YourName_personal_notebook'. Share this notebook with Yarden. This standard naming will allow Yarden to keep track without bothering you. If you wish, you can open many other notebooks, including in your space, but the lab notebook is where you document all of your work. 
