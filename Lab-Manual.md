@@ -180,8 +180,27 @@ It goes without saying that all procedures in animal experiments are approved by
 ## Online Lab Resources
 We use multiple online resources for our everyday work:
 ### EverNote - Projects and Notebooks
-We have a 
+We document our work using EverNote. This tools allows a lot of flexibility and can be accessed from any device (phone, tablet, PC).
+We chose this tool after some discussion but this choice is not written in stone. Please feel free to bring better tools to Yarden's attention. Yarden will initiate a lab discussion to assess new options happily.
+**Getting an account**
+We purchase annual subscriptions and add lab members as users of our Team account. When starting as a new member please come to Yarden or a lab manager to make sure you get your account. If you already have a private account you can easily migrate notebooks to the new account.
+**Using Evernote**
+There are many things that can be done in EverNote but two are very important because they are the heart and soul of our scientific work:
+* Lab notebooks: A good lab notebook is one of the critical items that makes a great scientist. You can open many notebooks in EverNote but one should be your lab notebook. To open a lab notebook you first need to create a space and call it 'YourName_space' (e.g. Yarden_Cohen_space). Then, open a notebook in that space and call it 'YourName_personal_notebook'. Share this notebook with Yarden. This standard naming will allow Yarden to keep track without bothering you. If you wish, you can open many other notebooks, including in your space, but the lab notebook is where you document all of your work. 
+
+On average, you should make an entry in your notebook almost every day. The rate, ofcourse, depends on what you're doing. Experimental work is documented every day in detail but manuscript writing is not. Still, if a week of work passes and you wrote only once in your notebook it should be a sign to check that no important work is left undocumented.
+
+Ask other lab members and Yarden to show you some examples. A lab notebook title should always be formatted 'YYYY_MM_DD Title about what I did today'. This formatting guarantees easy sorting of entries.
+
+* Project spaces: We open project spaces to document collaborative and\or project-specific work, code, findings, etc'. **Note:** writing in a project notebook does not replace documentation in your personal notebook. Since EverNote easily allows it, copy entries in project notebook to your personal notebook.
+
 ### Slack - Communication
+We have a [slack subscription](NeuralSyntaxLab.slack.com). Slack makes conversations and communications easy. We use Slack for two main purposes:
+* Chats: To keep chatter to whereever it's needed we use DMs in Slack.
+* Topic channels: We already have a #general and a #random channels and all lab members are free to open whatever topic channels (including ad-hoc like the #lab_opening_festivities channel). These channels are used for discussions and sharing ad-hoc data, code, etc'. **Remember:** our subsciption is free and 3-month old data is deleted. To keep organized work, data, etc' use EverNote.  
+**We do not use Slack for lab notebook!**
+We find Slack to be to disorganized for the purpose of documenting our work. Also, Slack allows collaborators and mentors to create a mess in a Slack channel when this channel is used as an organized notebook. Thus, we use Slack for communication only.
+
 ### GitHub - Code, Procedures, Projects
 We have a [GitHub organization](https://github.com/NeuralSyntaxLab). In our *Neural Syntax Lab* organization we host repositories of (mostly) four different types:
 * Personal repositories: Personal repositories can include whatever code or documents that lab members work on and wish to use git for version control. Personal repositories must be private (only approved collaborators have access). Private repositories are created via an option that must be chosen when starting them.  
