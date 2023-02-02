@@ -1,4 +1,3 @@
-
 Operations and procedures in our lab are curated in two complementary ways:
 * General protocols that we all share are fully described in this document as sub headings.
 * Protocols that are changing per project, per user, or in time (e.g. annually), and protocols that are very technical and lengthy will be curated in the **code** section and will be briefly mentioned and linked to here.   
@@ -30,19 +29,19 @@ Also, always pay attention to:
 
 ### Duration of housing:
 
-In studies involving long term tracking of song development, or long term physiology recordings, the birds will be kept for periods of up to 5 months in sound-proof chambers. If your bird does not need to be in the lab, it is preferred to house it socially in the aviary.
+Our studies involve long term tracking of song development, and physiology recordings that may be long or short term. Therefore, each project and each experiment may have a different approved duration for keeping birds in the the recording setup (in sound-proof chambers). Before bringing birds into the lab, make sure to be acquainted with the approved protocol. That said, if your bird does not need to be in the lab, it is preferred to house it in the aviary.
 
 ### Health checks:
 
 Birds need to be checked twice daily (preferably once in the morning and once in the afternoon). Sign of on a health chart with initials (not check marks).
 
-Every room that contains birds includes a health check chart. Initials of the lab member on the health check chart indicates that a visual check of the health status of all birds in the room was made. Birds with health problems are flagged for additional attention with a “health alert” cage tag. Any behavioral indications of ongoing pain or distress results in euthanasia of the animal. Any birds showing general signs of illness will be euthanized, for the sake of the colony. The exceptions to this rule include birds that have been pecked, or physically injured in their cages and mild signs of possible diarrhea (without other general signs of illness.) Cages that are dirtied by excessively liquid droppings indicate a definite health concern, and birds will be euthanized. If any bird subjected to this treatment shows signs of deterioration in its condition, minimal improvement over 2-5 days or the possibility of being plagued by a more serious malady, they will be subjected to euthanasia. Any bird exhibiting signs of contagious disease, extreme discomfort or illness, or is afflicted by a chronic problem such as broken limbs, paralysis, as well as any birds showing signs of poor health, weakness and lethargy will be euthanized. There is a lab member on site every day, including weekends and holidays (can be a rotation student, but need to be communicated so that all birds are checked).
+Every room that contains birds includes a health check chart (e.g. [this one](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Lab%20Forms/BirdMonitoring.xlsx)). Initials of the lab member on the health check chart indicates that a visual check of the health status of all birds in the room was made. Birds with health problems are flagged for additional attention with a [“health alert” cage tag](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Lab%20Forms/BirdHealthAlert.pdf). Any behavioral indications of ongoing pain or distress results in euthanasia of the animal. Any birds showing general signs of illness will be euthanized, for the sake of the colony. The exceptions to this rule include birds that have been pecked, or physically injured in their cages and mild signs of possible diarrhea (without other general signs of illness.) Cages that are dirtied by excessively liquid droppings indicate a definite health concern, and birds will be euthanized. If any bird subjected to this treatment shows signs of deterioration in its condition, minimal improvement over 2-5 days or the possibility of being plagued by a more serious malady, they will be subjected to euthanasia. Any bird exhibiting signs of contagious disease, extreme discomfort or illness, or is afflicted by a chronic problem such as broken limbs, paralysis, as well as any birds showing signs of poor health, weakness and lethargy will be euthanized. There is a lab member on site every day, including weekends and holidays (can be a rotation student, but need to be communicated so that all birds are checked).
 
-Euthanasia is carried only after conferring with the vet or the PI.
+Euthanasia is carried only after conferring with the vet or the PI. The PI must be notified when health concerns are raised and prior to starting treatment or euthanizing birds in the lab.
 
-### Socializing Birds:
+### Monitoring and caring for the wellbeing of birds:
 
-Zebra finches should be given social exposure to conspecifics by opening chamber doors 5 times weekly for a minimum of one hour each time. Canaries should be socialized in the same manner unless experiments require otherwise. Records of social exposure times should be maintained nearby each sound isolation chamber.
+Beyond the general care, the health checks, and treatments described above, each protocol will detail specific modes of enrichment that can be implemented to increase the wellbeing of birds in the lab. These modes will differ between experiments and between Zebra finches and canaries. Each protocol will also describe the means for monitoring the stable wellbeing of the animals.
 
 ### Cleaning:
 
@@ -51,6 +50,54 @@ Zebra finches should be given social exposure to conspecifics by opening chamber
 * Water sippers should be sterilized weekly (serviced in aviary)
 * The cage itself is washed and sterilized every 22 weeks, or as soon as it becomes visibly dirty, whichever comes first (put on dirty rack in aviary). At the time of cage sterilization, sound-proof foam (if used) should be removed, vacuumed and sprayed with quatricide and left to dry, or replaced if it is visibly dirty. The interior plastic walls of the sound chamber itself should be washed with quatricide.
 If Quatricide PV is used to clean implements, staff must make sure that they are well rinsed (3 rinses), as we assume that trace amounts of Quatricide PV could be harmful to the birds.
+
+### Euthanasia
+
+Birds will be killed following strict end-point guidelines. General guidelines are mentioned above and others may be project-specific. Needless to say, get aquainted with the papproved protocols for your experiment. Birds in an experiment will be killed after obtaining approval by the PI. Birds in the lab that are not in an experiment will be killed after obtaining approval of the PI or the accompanying vet. Despite this, birds under severe distress or suffering that meet end-point requirements will be killed with no need for approval. We separate euthaniasia procedures into three distinct cases:
+
+1. **General end-point:** Birds that are killed due to health issues (e.g. above) or other planned end points.
+2. **Prior to perfusion and necropsy:** We kill birds prior to performing perfusion and necropsy. This procedure is slightly different than the general case.
+3. **During surgery:** Birds may be killed during a surgery to prevent unnecessary suffering.
+
+Euthanasia is most commonly done by injecting, IC (intracoelomic), with 250mg/kg euthasol (this is 0.1-0.2ml of the strandard solution in Zebra finches and 0.2-0.3ml in canaries). 
+
+Differnces between the 3 cases and detailed steps are in [this protocol](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Animal%20Wellfare%20and%20Euthanasia/EuthanasiaProrotocls.md)
+
+
+ 
+
+# Experimental procedures
+
+Experimental procedures are strictly project-specific. While certain activities (e.g. sound recording) are shared by most of our experiments, we must obtain IACUC approvals to each project separately. Even procedures that are shared by **all** projects are often too detailed for this section. We, therefore, list the general standard procedures here with links to the detailed protocols:
+
+### Common lab solutions and dilutions 
+
+This document lists the protocols for preparing solutions and dilutions that are commonly used in our lab:
+* Injectible Meloxicam
+* Oral Meloxicam
+* Lidocaine
+* Euthasol (Pentobarbitol)
+* 8% PFA (Paraformaldehyde)
+
+### Sound recording
+* 
+
+### Surgical procedures
+
+* General procedures - [This protocol](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Surgical%20Procedures/general_surgical_procedures.md) details how we prepare for surgeries, monitor animals before, during, and after surgeries, and how we troubleshoot general issues.
+* Injecting into the brain
+* Implanting electrodes
+* Implanting optical windows
+* Epifluorescence verification of dye or fluorescence protein expression
+* Antidromic identification
+
+
+### Immunohistochemistry
+* **Perfusion**: This protocol  
+Under constructions - will link to our protocols for histological assays
+
+### Viruses
+Under constructions - will link to our protocols for preparing or purchasing and aliquating viruses
 
 ---
 # WIS computing resources
