@@ -64,17 +64,14 @@ Birds will be killed following strict end-point guidelines. General guidelines a
 Euthanasia is most commonly done by injecting, IC (intracoelomic), with 250mg/kg euthasol (this is 0.1-0.2ml of the strandard solution in Zebra finches and 0.2-0.3ml in canaries). 
 
 Differnces between the 3 cases and detailed steps are in [this protocol](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Animal%20Wellfare%20and%20Euthanasia/EuthanasiaProrotocls.md)
-
-
- 
-
+---
 # Experimental procedures
 
 Experimental procedures are strictly project-specific. While certain activities (e.g. sound recording) are shared by most of our experiments, we must obtain IACUC approvals to each project separately. Even procedures that are shared by **all** projects are often too detailed for this section. We, therefore, list the general standard procedures here with links to the detailed protocols:
 
 ### Common lab solutions and dilutions 
 
-This document lists the protocols for preparing solutions and dilutions that are commonly used in our lab:
+[This document](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions/GeneralLabDilutionsSolutions.md) lists the protocols for preparing solutions and dilutions that are commonly used in our lab:
 * Injectible Meloxicam
 * Oral Meloxicam
 * Lidocaine
