@@ -86,7 +86,7 @@ Experimental procedures are strictly project-specific. While certain activities 
 
 * [General procedures](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Surgical%20Procedures/general_surgical_procedures.md) - The protocol details how we prepare for surgeries, monitor animals before, during, and after surgeries, the process of surgical procedures shared by all projects, and how we troubleshoot general issues.
 * [Injecting into the brain](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Surgical%20Procedures/Injecting_into_the_brain.md) - The protocol details the steps for injecting into the brain. Project specific and material specific adaptations may change these instructions.
-* Implanting stimulation electrodes - Under constructions...
+* [Implanting stimulation electrodes](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Surgical%20Procedures/Implanting_stimulation_electrodes.md) - The protocol details the steps for implanting stimulation electrodes for processes such as antidromic identification.
 * Implanting recording electrodes:
     - These are strictly project-specific protocols.
     - Protocols will be updated as projects start in the lab
