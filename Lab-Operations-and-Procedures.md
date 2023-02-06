@@ -71,7 +71,7 @@ Experimental procedures are strictly project-specific. While certain activities 
 
 ### Common lab solutions and dilutions 
 
-[This document](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions/GeneralLabDilutionsSolutions.md) lists the protocols for preparing solutions and dilutions that are commonly used in our lab:
+[This document](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/GeneralLabDilutionsSolutions.md) lists the protocols for preparing solutions and dilutions that are commonly used in our lab:
 * Injectible Meloxicam
 * Oral Meloxicam
 * Lidocaine
@@ -79,16 +79,16 @@ Experimental procedures are strictly project-specific. While certain activities 
 * 8% PFA (Paraformaldehyde)
 
 ### Sound recording
-* 
+* Under constructions...
 
 ### Surgical procedures
 
-* General procedures - [This protocol](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Surgical%20Procedures/general_surgical_procedures.md) details how we prepare for surgeries, monitor animals before, during, and after surgeries, and how we troubleshoot general issues.
-* Injecting into the brain
-* Implanting electrodes
-* Implanting optical windows
-* Epifluorescence verification of dye or fluorescence protein expression
-* Antidromic identification
+* General procedures - [This protocol](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Surgical%20Procedures/general_surgical_procedures.md) details how we prepare for surgeries, monitor animals before, during, and after surgeries, the process of surgical procedures shared by all projects, and how we troubleshoot general issues.
+* Injecting into the brain - Under constructions...
+* Implanting electrodes - Under constructions...
+* Implanting optical windows - Under constructions...
+* Epifluorescence verification of dye or fluorescence protein expression - Under constructions...
+* Antidromic identification - Under constructions...
 
 
 ### Immunohistochemistry
