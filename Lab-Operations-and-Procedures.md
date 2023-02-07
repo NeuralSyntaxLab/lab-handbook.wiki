@@ -107,10 +107,10 @@ Sound recording quality is key in our experiments. While there are many good opt
 * [Implanting stimulation electrodes](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Surgical%20Procedures/Implanting_stimulation_electrodes.md) - The protocol details the steps for implanting stimulation electrodes for processes such as antidromic identification.
 * Implanting recording electrodes:
     - These are strictly project-specific protocols.
-    - Protocols will be updated as projects start in the lab
+    - Protocols will be updated as projects start in the lab.
 * Implanting optical windows: 
-    - Implanting a GRIN relay lens
-    - These are strictly project-specific protocols.
+    - Implanting a GRIN relay lens above HVC.
+    - Implanting a glass window - TBD.
 * Epifluorescence verification of dye or fluorescence protein expression - Under constructions...
 * Antidromic identification - Under constructions...
 
