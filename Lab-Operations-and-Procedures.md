@@ -80,7 +80,23 @@ Experimental procedures are strictly project-specific. While certain activities 
 * 8% PFA (Paraformaldehyde)
 
 ### Sound recording
-* Under constructions...
+
+Sound is recorded in most of our experiments and in 'song screening' - the assessing of the quantity, richness, and quality of a bird's repertoire prior to choosing it for experimentation.
+
+The **Recording setup** is similar to all experiments: 
+
+* Birds are housed in sound-proof chambers that include systems for low-noise air circulation and light control.
+* Each chamber includes a lavalier micophone (Audio Technica AT803) or several.
+* Signals from batches of 8 micophones are digitized by an external sound card (Focusrite - Scarlett 18i20).
+	- Sound card can be chained and allow modularity in experiment size.
+* Sound cards are connected via USB to a computer that saves the data using the Boom Recorder software.   
+*Recording chamber and microphone placement guidelines:*
+
+Sound recording quality is key in our experiments. While there are many good options to organizing a recording chamber and to placing a microphone, there are guidelines to avoid mistakes:
+* The echo time of a chamber should not be to large. If too large if can be reduced using acoustic foam.
+* Noise sources in the chamber reduce quality. Those can be constant, like a noisy motor or fan, or transient, like bedding materials that are noisy when birds walk on them.
+* Microphones should not be positions next to vents, fans, and air intakes.
+* Microphones should be positioned at about the middle height of the chamber (not on the floor or on the ceiling) and, if possible, not extremely close to a flat surface. 
 
 ### Surgical procedures
 
