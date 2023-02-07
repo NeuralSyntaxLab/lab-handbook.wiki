@@ -89,7 +89,9 @@ The **Recording setup** is similar to all experiments:
 * Each chamber includes a lavalier micophone (Audio Technica AT803) or several.
 * Signals from batches of 8 micophones are digitized by an external sound card (Focusrite - Scarlett 18i20).
 	- Sound card can be chained and allow modularity in experiment size.
-* Sound cards are connected via USB to a computer that saves the data using the Boom Recorder software.   
+* Sound cards are connected via USB to a computer that saves the data using the Boom Recorder software. 
+
+
 *Recording chamber and microphone placement guidelines:*
 
 Sound recording quality is key in our experiments. While there are many good options to organizing a recording chamber and to placing a microphone, there are guidelines to avoid mistakes:
