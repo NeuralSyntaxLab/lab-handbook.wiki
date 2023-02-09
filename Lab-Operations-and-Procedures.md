@@ -61,7 +61,7 @@ Birds will be killed following strict end-point guidelines. General guidelines a
 2. **Prior to perfusion and necropsy:** We kill birds prior to performing perfusion and necropsy. This procedure is slightly different than the general case.
 3. **During surgery:** Birds may be killed during a surgery to prevent unnecessary suffering.
 
-Euthanasia is most commonly done by injecting, IC (intracoelomic), with 250mg/kg euthasol (this is 0.1-0.2ml of the standard solution in Zebra finches and 0.2-0.3ml in canaries). 
+Euthanasia is most commonly done by injecting, IC (intracoelomic), with 250mg/kg pentobarbital (this is 0.1-0.2ml of the standard solution in Zebra finches and 0.2-0.3ml in canaries). 
 
 Differences between the 3 cases and detailed steps are in [this protocol](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Animal%20Wellfare%20and%20Euthanasia/EuthanasiaProrotocls.md)
 
@@ -76,7 +76,7 @@ Experimental procedures are strictly project-specific. While certain activities 
 * Injectible Meloxicam
 * Oral Meloxicam
 * Lidocaine
-* Euthasol (Pentobarbitol)
+* Pentobarbital
 * 8% PFA (Paraformaldehyde)
 
 ### Sound recording
