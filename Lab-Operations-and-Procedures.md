@@ -122,7 +122,7 @@ Sound recording quality is key in our experiments. While there are many good opt
     - These are strictly project-specific protocols.
     - Protocols will be updated as projects start in the lab.
 * Implanting optical windows: 
-    - [Implanting a GRIN relay lens above HVC]().
+    - [Implanting a GRIN relay lens above HVC](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Surgical%20Procedures/Implanting_a_GRIN_lens_above_HVC.md).
     - Implanting a glass window - TBD.
 * Epifluorescence verification of dye or fluorescence protein expression - Under constructions...
 * Antidromic identification - Under constructions...
