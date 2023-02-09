@@ -37,9 +37,9 @@ Birds need to be checked twice daily (preferably once in the morning and once in
 
 Every room that contains birds includes a health check chart (e.g. [this one](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Lab%20Forms/BirdMonitoring.xlsx)). Initials of the lab member on the health check chart indicates that a visual check of the health status of all birds in the room was made. Birds with health problems are flagged for additional attention with a [“health alert” cage tag](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Lab%20Forms/BirdHealthAlert.pdf). 
 
-### Treating birds
+### Treating sick or injured birds
 
-Any behavioral indications of ongoing pain or distress results in euthanasia of the animal. Any birds showing general signs of illness will be euthanized, for the sake of the colony. The exceptions to this rule include birds that have been pecked, or physically injured in their cages and mild signs of possible diarrhea (without other general signs of illness.) Cages that are dirtied by excessively liquid droppings indicate a definite health concern, and birds will be euthanized. If any bird subjected to this treatment shows signs of deterioration in its condition, minimal improvement over 2-5 days or the possibility of being plagued by a more serious malady, they will be subjected to euthanasia. Any bird exhibiting signs of contagious disease, extreme discomfort or illness, or is afflicted by a chronic problem such as broken limbs, paralysis, as well as any birds showing signs of poor health, weakness and lethargy will be euthanized. There is a lab member on site every day, including weekends and holidays (can be a rotation student, but need to be communicated so that all birds are checked).
+Any behavioral indications of ongoing pain or distress requires a decision of treatment or euthanasia of the animal. Any birds showing general signs of illness will be euthanized, for the sake of the colony. The exceptions to this rule include birds that have been pecked, or physically injured in their cages and mild signs of possible diarrhea (without other general signs of illness.) Cages that are dirtied by excessively liquid droppings indicate a definite health concern, and birds will be euthanized. If any bird subjected to this treatment shows signs of deterioration in its condition, minimal improvement over 2-5 days or the possibility of being plagued by a more serious malady, they will be subjected to euthanasia. Any bird exhibiting signs of contagious disease, extreme discomfort or illness, or is afflicted by a chronic problem such as broken limbs, paralysis, as well as any birds showing signs of poor health, weakness and lethargy will be euthanized. There is a lab member on site every day, including weekends and holidays (can be a rotation student, but need to be communicated so that all birds are checked).
 
 Euthanasia is carried only after conferring with the vet or the PI. The PI must be notified when health concerns are raised and prior to starting treatment or euthanizing birds in the lab.
 
@@ -57,7 +57,12 @@ If Quatricide PV is used to clean implements, staff must make sure that they are
 
 ### Euthanasia
 
-Birds will be killed following strict end-point guidelines. General guidelines are mentioned above and others may be project-specific. Needless to say, get aquainted with the papproved protocols for your experiment. Birds in an experiment will be killed after obtaining approval by the PI. Birds in the lab that are not in an experiment will be killed after obtaining approval of the PI or the accompanying vet. Despite this, birds under severe distress or suffering that meet end-point requirements will be killed with no need for approval. We separate euthaniasia procedures into three distinct cases:
+Birds will be killed following strict end-point guidelines. General guidelines are mentioned above and others may be project-specific. Needless to say, get aquainted with the papproved protocols for your experiment. Killing a bird requires approval as follows:
+* Birds in an experiment will be killed after obtaining approval by the PI. 
+* Birds in the lab that are not in an experiment will be killed after obtaining approval of the PI or the accompanying vet. 
+* Despite this, birds under severe distress or suffering that meet end-point requirements will be killed with no need for approval. 
+
+We separate euthanasia procedures into three distinct cases:
 
 1. **General end-point:** Birds that are killed due to health issues (e.g. above) or other planned end points.
 2. **Prior to perfusion and necropsy:** We kill birds prior to performing perfusion and necropsy. This procedure is slightly different than the general case.
