@@ -39,7 +39,13 @@ Every room that contains birds includes a health check chart (e.g. [this one](ht
 
 ### Treating sick or injured birds
 
-Any behavioral indications of ongoing pain or distress requires a decision of treatment or euthanasia of the animal. Any birds showing general signs of illness will be euthanized, for the sake of the colony. The exceptions to this rule include birds that have been pecked, or physically injured in their cages and mild signs of possible diarrhea (without other general signs of illness.) Cages that are dirtied by excessively liquid droppings indicate a definite health concern, and birds will be euthanized. If any bird subjected to this treatment shows signs of deterioration in its condition, minimal improvement over 2-5 days or the possibility of being plagued by a more serious malady, they will be subjected to euthanasia. Any bird exhibiting signs of contagious disease, extreme discomfort or illness, or is afflicted by a chronic problem such as broken limbs, paralysis, as well as any birds showing signs of poor health, weakness and lethargy will be euthanized. There is a lab member on site every day, including weekends and holidays (can be a rotation student, but need to be communicated so that all birds are checked).
+Any behavioral indications of ongoing pain or distress require a decision of treatment or euthanasia of the animal. This decision and choice of treatment will be made by conferring with the PI and/or the vet immediately when health concerns are raised. Common cases and considerations are:
+* Birds showing general signs of illness may be euthanized for the sake of the colony. The exceptions to this rule include birds that have been pecked, or physically injured in their cages and mild signs of possible diarrhea (without other general signs of illness.) 
+* Cages that are dirtied by excessively liquid droppings indicate a definite health concern. Birds may be treated in the lab, taken to quarantine in the aviary, or killed. 
+* If any bird, subjected to treatment of a health issue, shows signs of deterioration in its condition, minimal improvement over 2-5 days or the possibility of being plagued by a more serious malady, they will likely be subjected to euthanasia. 
+* Any bird exhibiting signs of contagious disease, extreme discomfort or illness, or is afflicted by a chronic problem such as broken limbs, paralysis, as well as any birds showing signs of poor health, weakness and lethargy will be very likely euthanized. 
+
+There is a lab member on site every day, including weekends and holidays (can be a rotation student, but need to be communicated so that all birds are checked).
 
 Euthanasia is carried only after conferring with the vet or the PI. The PI must be notified when health concerns are raised and prior to starting treatment or euthanizing birds in the lab.
 
