@@ -16,6 +16,10 @@ Water bottles: Water bottles should be filled all the way, to ensure a proper se
 
 Seed: Birds de-husk their seeds, and the husk often fall back in the seed cup. Therefore, a cup might look full to you, but there might be nothing to eat for the bird and it might starve. Therefore, once every ~1-3 days (depending on the seed cup size & number of birds in the cage) blow over the cup above a trash can to remove husks, or throw away the top ~1 cm of seeds.
 
+### Duration of housing
+
+Our studies involve long term tracking of song development, and physiology recordings that may be long or short term. Therefore, each project and each experiment may have a different approved duration for keeping birds in the the recording setup (in sound-proof chambers). Before bringing birds into the lab, make sure to be acquainted with the approved protocol. That said, if your bird does not need to be in the lab, it is preferred to house it in the aviary.
+
 ### Signs of Illness
 
 General signs to look for are puffed-up feathers, closed eyes or eyes are pinched, lethargic, not paying attention to your presence, moving slowly (very easy to catch), keeping their beak open constantly. First things to check when you see this are air flow (cold in cage?), water bottle (sipper not clogged?), food available.
@@ -27,15 +31,13 @@ Also, always pay attention to:
 * Feces: not too wet, normal amount (no feces means obstipation, a lot is often one of the signs of diarrhoea)
 * If you have any doubts: ask the vet or an experienced lab member for advice.
 
-### Duration of housing
-
-Our studies involve long term tracking of song development, and physiology recordings that may be long or short term. Therefore, each project and each experiment may have a different approved duration for keeping birds in the the recording setup (in sound-proof chambers). Before bringing birds into the lab, make sure to be acquainted with the approved protocol. That said, if your bird does not need to be in the lab, it is preferred to house it in the aviary.
-
-### Health checks
+### Routine health checks
 
 Birds need to be checked twice daily (preferably once in the morning and once in the afternoon). Sign of on a health chart with initials (not check marks).
 
 Every room that contains birds includes a health check chart (e.g. [this one](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Lab%20Forms/BirdMonitoring.xlsx)). Initials of the lab member on the health check chart indicates that a visual check of the health status of all birds in the room was made. Birds with health problems are flagged for additional attention with a [“health alert” cage tag](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Lab%20Forms/BirdHealthAlert.pdf). 
+
+### Treating birds
 
 Any behavioral indications of ongoing pain or distress results in euthanasia of the animal. Any birds showing general signs of illness will be euthanized, for the sake of the colony. The exceptions to this rule include birds that have been pecked, or physically injured in their cages and mild signs of possible diarrhea (without other general signs of illness.) Cages that are dirtied by excessively liquid droppings indicate a definite health concern, and birds will be euthanized. If any bird subjected to this treatment shows signs of deterioration in its condition, minimal improvement over 2-5 days or the possibility of being plagued by a more serious malady, they will be subjected to euthanasia. Any bird exhibiting signs of contagious disease, extreme discomfort or illness, or is afflicted by a chronic problem such as broken limbs, paralysis, as well as any birds showing signs of poor health, weakness and lethargy will be euthanized. There is a lab member on site every day, including weekends and holidays (can be a rotation student, but need to be communicated so that all birds are checked).
 
