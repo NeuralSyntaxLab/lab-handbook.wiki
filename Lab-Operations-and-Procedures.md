@@ -133,7 +133,28 @@ Sound recording quality is key in our experiments. While there are many good opt
 Under constructions - will link to our protocols for histological assays
 
 ### Viruses
-Under constructions - will link to our protocols for preparing or purchasing and aliquating viruses
+Dear Neural Syntax Lab member, working with viruses it’s a serious thing, before jumping straight into work, please read the instructions bellow and the [Annual safety program](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Annual%20Safety%20Program/asp_cohenlab_uptodate.pdf) carefully, make sure to work with the proper protective clothing and participate in “working with viruses” safety training at the institute (contact safety unit for more details). Lastly, in any case of a safety problem/accident during work with viruses please update Yarden ASAP. 
+
+There are several protocols and steps which are required for making lentiviruses, here we will list all of the required protocols.
+it is advised to read every protocol before making lentivirus and ask for guidance if needed.  
+
+[1.  ordering plasmids from Addgene](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/lentivirus%20production%20protocols/1.ordering%20plasmids%20from%20Addgene.md)
+    
+[2.  bacteria culture](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/lentivirus%20production%20protocols/2.bacteria%20culture.md)
+    
+[3.  bacterial inoculation](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/lentivirus%20production%20protocols/3.bacterial%20inoculation.md)
+    
+[4.  plasmid purification (maxiprep)](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/lentivirus%20production%20protocols/4.%20plasmid%20purification.md)
+    
+[5.  plasmid concentration check(NanoDrop)](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/lentivirus%20production%20protocols/5.%20plasmid%20concentration%20check.md)
+    
+[6.  plasmid integrity verification  (PCR, restriction digestion analysis, primer ordering)](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/lentivirus%20production%20protocols/6.plasmid%20integrity%20verification(sequencing).md)
+    
+[7.  cell culture and mycoplasma testing](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/lentivirus%20production%20protocols/7.HEK%20293T%20cells%20split%20and%20maintenance.md)
+    
+[8. Transfection (lentivirus making)](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/lentivirus%20production%20protocols/8.Transfection.md)
+    
+[9.  virus titer (validation of viral quantity)](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals,%20Solutions,%20Dlutions,%20and%20Reagents/lentivirus%20production%20protocols/9.virus%20titer%20(validation%20of%20viral%20quantity).md)
 
 ---
 # WIS computing resources
