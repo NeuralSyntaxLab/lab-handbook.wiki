@@ -92,6 +92,8 @@ Experimental procedures are strictly project-specific. While certain activities 
 * Pentobarbital
 * 8% PFA (Paraformaldehyde)
 
+To calculate how much drugs to gie based on their concentration and dilution we use [this table](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/DoseCalculator.xlsx)
+
 ### Sound recording
 
 Sound is recorded in most of our experiments and in 'song screening' - the assessing of the quantity, richness, and quality of a bird's repertoire prior to choosing it for experimentation.
