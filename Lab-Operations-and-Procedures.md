@@ -160,6 +160,13 @@ It is advised to read every protocol before making lentivirus and ask for guidan
 [9.  Virus titer (validation of viral quantity)](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/lentivirus%20production%20protocols/9.Virus%20titer%20(validation%20of%20viral%20quantity).md)
 
 ---
+# Safety procedures
+In addition to the [annual safety program](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Annual-Safety-Program) we are required to follow safety procedures for specific lab operations:
+
+* [Injecting lentivirus](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Lab%20SOPs/SOP-%20virus%20injection%20Yarden%20Cohen%20lab_16.05.2023.doc)
+* [Lasers](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Lab%20SOPs/%D7%93%D7%A8%D7%99%D7%A9%D7%95%D7%AA%20%D7%9C%D7%9E%D7%A2%D7%91%D7%93%D7%95%D7%AA%20%D7%9C%D7%99%D7%99%D7%96%D7%A8%20%D7%93%D7%A8%D7%92%D7%94%204%20%D7%A9%D7%9C%20%D7%99%D7%A8%D7%93%D7%9F%20%D7%9B%D7%94%D7%9F%2008.2022.docx)
+
+---
 # WIS computing resources
 
 ## StorWIS
