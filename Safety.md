@@ -1,3 +1,4 @@
+# Annual Safety Program (ASP)
 Lab members are required to be acquainted with the lab's Annual Safety Program.
 
 This [document](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Annual%20Safety%20Program/asp_cohenlab_uptodate.pdf) curates all the potential hazards to personnel and the environment and the means to prevent, mitigate, and handle them. The document is renewed each year depending on activities planned in the lab.
