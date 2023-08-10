@@ -162,7 +162,7 @@ It is advised to read every protocol before making lentivirus and ask for guidan
 ---
 # Safety procedures
 Please refer to the **Safety** tab in this wiki to find procedures regarding:
-* The annual safety program
+* The annual safety program - This document updates every year. It is mandatory and contains all the major safety protocols in the lab.
 * SOPs
 * MSDSs
 
