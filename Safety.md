@@ -11,7 +11,7 @@ Email: [dalia.seger@weizmann.ac.il](mailto:dalia.seger@weizmann.ac.il)
 
 # SOPs
 * [Lentivirus injection](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Safety%20protocols%2C%20msds%2C%20asp%2C%20sop/Lab%20SOPs/SOP-%20virus%20injection%20Yarden%20Cohen%20lab_16.05.2023.doc)
-* [Lasers](tbd)
+* [Lasers](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Safety%20protocols%2C%20msds%2C%20asp%2C%20sop/Lab%20SOPs/%D7%93%D7%A8%D7%99%D7%A9%D7%95%D7%AA%20%D7%9C%D7%9E%D7%A2%D7%91%D7%93%D7%95%D7%AA%20%D7%9C%D7%99%D7%99%D7%96%D7%A8%20%D7%93%D7%A8%D7%92%D7%94%204%20%D7%A9%D7%9C%20%D7%99%D7%A8%D7%93%D7%9F%20%D7%9B%D7%94%D7%9F%2008.2022.docx)
 
 
 # MSDSs
