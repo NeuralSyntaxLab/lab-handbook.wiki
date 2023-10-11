@@ -83,16 +83,26 @@ Differences between the 3 cases and detailed steps are in [this protocol](https:
 
 Experimental procedures are strictly project-specific. While certain activities (e.g. sound recording) are shared by most of our experiments, we must obtain IACUC approvals to each project separately. Even procedures that are shared by **all** projects are often too detailed for this section. We, therefore, list the general standard procedures here with links to the detailed protocols:
 
-### Common lab solutions and dilutions 
+### General environmental control system for longitudinal experiments
 
-[This document](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/GeneralLabDilutionsSolutions.md) lists the protocols for preparing solutions and dilutions that are commonly used in our lab:
-* Injectible Meloxicam
-* Oral Meloxicam
-* Lidocaine
-* Pentobarbital
-* 8% PFA (Paraformaldehyde)
+Most experiments in our lab invovle housing songbirds in soundproof chambers. As long as birds are housed in these chambers we make sure to control their environmental conditions using a general setup that is shared by all projects in the lab. 
 
-To calculate how much drugs to gie based on their concentration and dilution we use [this table](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/DoseCalculator.xlsx)
+*Setting up this control system has hardware and software components:*
+
+* Hardware components, wiring, and construction: We build a custom modular setup to control 1-8 acoustic chambers from a single Raspberry Pi that controls the system through an Arduino controller. [This document](link) describes the sensors (light, humidity, temperature ..) and light switches and how to connect them to the Arduino card.
+* Software components and configuration: [This repository](link) contains the scripts (python and bash) that run on the Raspberry Pi, the Arduino code, and instructions for setting up and configuring the Raspberry Pi's system. The repository also includes instructions for configuring daily data backup to the lab's [stroWIS drive](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Operations-and-Procedures#storwis).
+
+*Operating the control system:*
+Once the setup is ready, the system is very simple to operate and oversee: 
+* We use a simple text configuration file to set the light cycle schedule
+TODO: add description and example
+
+* The system sends reports via slack.
+TODO: describe how to set this up and what the reports contain.
+
+* The system saves data
+TODO: describe where the data is saved and where is the backup.
+
 
 ### Sound recording
 
@@ -114,6 +124,17 @@ Sound recording quality is key in our experiments. While there are many good opt
 * Noise sources in the chamber reduce quality. Those can be constant, like a noisy motor or fan, or transient, like bedding materials that are noisy when birds walk on them.
 * Microphones should not be positions next to vents, fans, and air intakes.
 * Microphones should be positioned at about the middle height of the chamber (not on the floor or on the ceiling) and, if possible, not extremely close to a flat surface. 
+
+### Common lab solutions and dilutions 
+
+[This document](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/GeneralLabDilutionsSolutions.md) lists the protocols for preparing solutions and dilutions that are commonly used in our lab:
+* Injectible Meloxicam
+* Oral Meloxicam
+* Lidocaine
+* Pentobarbital
+* 8% PFA (Paraformaldehyde)
+
+To calculate how much drugs to give based on their concentration and dilution we use [this table](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/DoseCalculator.xlsx)
 
 ### Surgical procedures
 
