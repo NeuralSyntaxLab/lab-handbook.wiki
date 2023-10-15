@@ -25,6 +25,7 @@ Except for the trigger relay module, the rest of the sensors are assembled in a 
  * Hot glue gun
  * A tool to make holes in the plastic box (I used a soldering pencil, not from the soldering station!)
  * A multimeter
+ * An electrical type (such as isolierband)
 
 ## Sensor box assembly
   * Make a small hole for the light-dependent resistor cable in the box lid.
@@ -44,8 +45,22 @@ D-Sub connector connections:
 
 * If you have a male D-Sub connector, cut the male side of your D-Sub cable and expose its wires, or vice versa if you have a female D-Sub connector.
 
+*Connect the D-Sub connector to the compatible side of the cable. At the connector back (the side that is not connected to the cable) there are 9 
+ numbered soldering cups. 
+ Using the multimeter, identify which soldering cup is connected to which exposed cable. 
+ For example, touch the red wire with one end of the multimeter and the soldering cup with the other. If the multimeter made a bip sound, this means they 
+ are connected.  
+
+*Identify the soldering cup that is connected to the red D-Sub wire. This will be connected to the 5V input.
+*Identify the soldering cup that is connected to the Black D-Sub wire. This will be connected to the ground input.
+
+
 * Solder one leg of the LDR to one leg of the 10kohm resistor. This will be the output leg. Solder the other leg of the LDR to 5V input and the other leg of the 10 Kohm resistor to a ground. As in the picture below
 <img width="615" alt="image" src="https://github.com/NeuralSyntaxLab/lab-handbook/assets/111876216/12172c92-33e1-450e-b885-49c7b61af875">
 
+ * Solder the output leg to an individual cup. This will be connected to Arduino pin A0 via the D-Sub cable.
+ * The [DHT22 sensor](https://il.farnell.com/dfrobot/sen0137/dht22-temp-humidity-sensor-arduino/dp/3517874), has a connector of itself and it comes with 
+  a specific cable with red (5V input), black (ground input) and green (digital output) wires.As in the picture below :
+<img width="500" alt="image" src="https://github.com/NeuralSyntaxLab/lab-handbook/assets/111876216/9496dd76-77f1-4c3d-a0f5-1931c2456bb7">
 
-
+ * Solder the red wire to the 5V input, solder the black wire to the ground input, and solder the green wire to a desired soldering cup. This will be the digital input for the temperature and humidity that will connect to Arduino pin 8.
