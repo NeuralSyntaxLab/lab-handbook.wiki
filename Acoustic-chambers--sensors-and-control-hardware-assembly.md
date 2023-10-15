@@ -45,14 +45,14 @@ D-Sub connector connections:
 
 * If you have a male D-Sub connector, cut the male side of your D-Sub cable and expose its wires, or vice versa if you have a female D-Sub connector.
 
-*Connect the D-Sub connector to the compatible side of the cable. At the connector back (the side that is not connected to the cable) there are 9 
+* Connect the D-Sub connector to the compatible side of the cable. At the connector back (the side that is not connected to the cable) there are 9 
  numbered soldering cups. 
  Using the multimeter, identify which soldering cup is connected to which exposed cable. 
  For example, touch the red wire with one end of the multimeter and the soldering cup with the other. If the multimeter made a bip sound, this means they 
  are connected.  
 
-*Identify the soldering cup that is connected to the red D-Sub wire. This will be connected to the 5V input.
-*Identify the soldering cup that is connected to the Black D-Sub wire. This will be connected to the ground input.
+* Identify the soldering cup that is connected to the red D-Sub wire. This will be connected to the 5V input.
+* Identify the soldering cup that is connected to the Black D-Sub wire. This will be connected to the ground input.
 
 
 * Solder one leg of the LDR to one leg of the 10kohm resistor. This will be the output leg. Solder the other leg of the LDR to 5V input and the other leg of the 10 Kohm resistor to a ground. As in the picture below
