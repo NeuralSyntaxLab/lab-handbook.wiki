@@ -56,11 +56,11 @@ D-Sub connector connections:
 
 
 * Solder one leg of the LDR to one leg of the 10kohm resistor. This will be the output leg. Solder the other leg of the LDR to 5V input and the other leg of the 10 Kohm resistor to a ground. As in the picture below
-<img width="615" alt="image" src="https://github.com/NeuralSyntaxLab/lab-handbook/assets/111876216/12172c92-33e1-450e-b885-49c7b61af875">
+<img width="400" alt="image" src="https://github.com/NeuralSyntaxLab/lab-handbook/assets/111876216/12172c92-33e1-450e-b885-49c7b61af875">
 
  * Solder the output leg to an individual cup. This will be connected to Arduino pin A0 via the D-Sub cable.
  * The [DHT22 sensor](https://il.farnell.com/dfrobot/sen0137/dht22-temp-humidity-sensor-arduino/dp/3517874), has a connector of itself and it comes with 
   a specific cable with red (5V input), black (ground input) and green (digital output) wires.As in the picture below :
-<img width="500" alt="image" src="https://github.com/NeuralSyntaxLab/lab-handbook/assets/111876216/9496dd76-77f1-4c3d-a0f5-1931c2456bb7">
+<img width="300" alt="image" src="https://github.com/NeuralSyntaxLab/lab-handbook/assets/111876216/9496dd76-77f1-4c3d-a0f5-1931c2456bb7">
 
  * Solder the red wire to the 5V input, solder the black wire to the ground input, and solder the green wire to a desired soldering cup. This will be the digital input for the temperature and humidity that will connect to Arduino pin 8.
