@@ -89,8 +89,8 @@ Most experiments in our lab invovle housing songbirds in soundproof chambers. As
 
 *Setting up this control system has hardware and software components:*
 
-* Hardware components, wiring, and construction: We build a custom modular setup to control 1-8 acoustic chambers from a single Raspberry Pi that controls the system through an Arduino controller. [This document](link) describes the sensors (light, humidity, temperature ..) and light switches and how to connect them to the Arduino card.
-* Software components and configuration: [This repository](link) contains the scripts (python and bash) that run on the Raspberry Pi, the Arduino code, and instructions for setting up and configuring the Raspberry Pi's system. The repository also includes instructions for configuring daily data backup to the lab's [stroWIS drive](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Operations-and-Procedures#storwis).
+* Hardware components, wiring, and construction: We build a custom modular setup to control 1-8 acoustic chambers from a single Raspberry Pi that controls the system through an Arduino controller. [This document](https://github.com/NeuralSyntaxLab/acoustic_chamber_environment_control/blob/main/Acoustic%20chambers%20%20sensors%20and%20control%20hardware%20assembly.md) describes the sensors (light, humidity, temperature ..) and light switches and how to connect them to the Arduino card.
+* Software components and configuration: [This repository](https://github.com/NeuralSyntaxLab/acoustic_chamber_environment_control/tree/main) contains the scripts (python and bash) that run on the Raspberry Pi, the Arduino code, and instructions for setting up and configuring the Raspberry Pi's system. The repository also includes instructions for configuring daily data backup to the lab's [stroWIS drive](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Operations-and-Procedures#storwis).
 
 *Operating the control system:*
 Once the setup is ready, the system is very simple to operate and oversee: 
