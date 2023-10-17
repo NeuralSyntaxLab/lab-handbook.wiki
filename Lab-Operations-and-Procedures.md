@@ -94,14 +94,16 @@ Most experiments in our lab invovle housing songbirds in soundproof chambers. As
 
 *Operating the control system:*
 Once the setup is ready, the system is very simple to operate and oversee: 
-* We use a simple text configuration file to set the light cycle schedule
-TODO: add description and example
+* We use a simple text configuration file to set the light cycle schedule. Examples and further explanation can be found [here](https://github.com/NeuralSyntaxLab/acoustic_chamber_environment_control/blob/main/config_files/How%20to%20use%20the%20config%20file.md)
 
 * The system sends reports via slack.
-TODO: describe how to set this up and what the reports contain.
+Our Python script automatically sends messages to a dedicated slack channel when the light turns on or off according to schedule. 
+the message contains the time when the light was turned on or off and in which acoustic chamber 
+
 
 * The system saves data
-TODO: describe where the data is saved and where is the backup.
+The data is saved automatically by the Python script onto a .csv file at a path chosen by the user.
+once a day at 6:00, the data is transferred to a desired location on the storWis service. See [Copying data to the remote disk](https://github.com/NeuralSyntaxLab/acoustic_chamber_environment_control/tree/main#copying-data-to-the-remote-disk) for further information 
 
 
 ### Sound recording
