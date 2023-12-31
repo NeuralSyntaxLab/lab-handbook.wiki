@@ -220,6 +220,15 @@ The lab Wiki is probably the resource you're currently using to read or edit thi
 The Wiki should serve as the nexus through which we can access all lab knowledge - from basic onboarding to directives and protocols. To avoid changing the Wiki (e.g. every year when a new safety plan is made) we keep the Wiki stable and only link to the changing protocol and procedure documents.
 
 ### DropBox - Active Data
+Data is hard earned and cherished. While students may keep data on local hard drives (in their work stations) and (up to 1GB) on their private [Weizmann network drives](https://www.weizmann.ac.il/WIT/storage-services/home-folder) it is crucial to keep multiple copies of research data. This is done in mainly two ways: DropBox is used to backup data that is currently being used (active data) and StorWIS is used to backup either data that is not currently being used (inactive) or data that is too large to be kept as a whole on DropBox or locally.
+
+**Getting Access**
+Weizmann provides basically unlimited storage on DropBox to the scientific community. To register follow [this link](https://www.weizmann.ac.il/WIT/storage-services/dropbox/general).
+
+**Data Types and Organization**
+The lab collects data of many types (song, video, electrophysiology, etc'). 
+In some cases the raw datasets are very large (may be several TBs). However, in all such cases (so far) the raw data is processesed and the actual analysis is carryied on much smaller data matrices. On DropBox we keep the data matrices that we actually use in analyses. *Important:* These are not files that are changed by analyses but the files that go into the analyses. These data matrices are saved in folders with clear dataset names that are shared by Yarden and the students working on the data and will be made public, in full if possible, with published papers. On DropBox we also keep analysis results data matrices. *Important:* These results data sets are not the results of every analysis but those that contribute to a publication. These are shared by Yarden and the students working on the data and will be made public, in full if possible, with published papers.    
+
 ### StorWIS - Inactive Data and Backup
 ### Quartzy - Acquisition
 
