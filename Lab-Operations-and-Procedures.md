@@ -83,16 +83,28 @@ Differences between the 3 cases and detailed steps are in [this protocol](https:
 
 Experimental procedures are strictly project-specific. While certain activities (e.g. sound recording) are shared by most of our experiments, we must obtain IACUC approvals to each project separately. Even procedures that are shared by **all** projects are often too detailed for this section. We, therefore, list the general standard procedures here with links to the detailed protocols:
 
-### Common lab solutions and dilutions 
+### General environmental control system for longitudinal experiments
 
-[This document](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/GeneralLabDilutionsSolutions.md) lists the protocols for preparing solutions and dilutions that are commonly used in our lab:
-* Injectible Meloxicam
-* Oral Meloxicam
-* Lidocaine
-* Pentobarbital
-* 8% PFA (Paraformaldehyde)
+Most experiments in our lab invovle housing songbirds in soundproof chambers. As long as birds are housed in these chambers we make sure to control their environmental conditions using a general setup that is shared by all projects in the lab. 
 
-To calculate how much drugs to gie based on their concentration and dilution we use [this table](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/DoseCalculator.xlsx)
+*Setting up this control system has hardware and software components:*
+
+* Hardware components, wiring, and construction: We build a custom modular setup to control 1-8 acoustic chambers from a single Raspberry Pi that controls the system through an Arduino controller. [This document](https://github.com/NeuralSyntaxLab/acoustic_chamber_environment_control/blob/main/Acoustic%20chambers%20%20sensors%20and%20control%20hardware%20assembly.md) describes the sensors (light, humidity, temperature ..) and light switches and how to connect them to the Arduino card.
+* Software components and configuration: [This repository](https://github.com/NeuralSyntaxLab/acoustic_chamber_environment_control/tree/main) contains the scripts (python and bash) that run on the Raspberry Pi, the Arduino code, and instructions for setting up and configuring the Raspberry Pi's system. The repository also includes instructions for configuring daily data backup to the lab's [stroWIS drive](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Lab-Operations-and-Procedures#storwis).
+
+*Operating the control system:*
+Once the setup is ready, the system is very simple to operate and oversee: 
+* We use a simple text configuration file to set the light cycle schedule. Examples and further explanation can be found [here](https://github.com/NeuralSyntaxLab/acoustic_chamber_environment_control/blob/main/config_files/How%20to%20use%20the%20config%20file.md)
+
+* The system sends reports via slack.
+Our Python script automatically sends messages to a dedicated slack channel when the light turns on or off according to schedule. 
+the message contains the time when the light was turned on or off and in which acoustic chamber 
+
+
+* The system saves data
+The data is saved automatically by the Python script onto a .csv file at a path chosen by the user.
+once a day at 6:00, the data is transferred to a desired location on the storWis service. See [Copying data to the remote disk](https://github.com/NeuralSyntaxLab/acoustic_chamber_environment_control/tree/main#copying-data-to-the-remote-disk) for further information 
+
 
 ### Sound recording
 
@@ -114,6 +126,17 @@ Sound recording quality is key in our experiments. While there are many good opt
 * Noise sources in the chamber reduce quality. Those can be constant, like a noisy motor or fan, or transient, like bedding materials that are noisy when birds walk on them.
 * Microphones should not be positions next to vents, fans, and air intakes.
 * Microphones should be positioned at about the middle height of the chamber (not on the floor or on the ceiling) and, if possible, not extremely close to a flat surface. 
+
+### Common lab solutions and dilutions 
+
+[This document](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/GeneralLabDilutionsSolutions.md) lists the protocols for preparing solutions and dilutions that are commonly used in our lab:
+* Injectible Meloxicam
+* Oral Meloxicam
+* Lidocaine
+* Pentobarbital
+* 8% PFA (Paraformaldehyde)
+
+To calculate how much drugs to give based on their concentration and dilution we use [this table](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Chemichals%2C%20Solutions%2C%20Dlutions%2C%20and%20Reagents/DoseCalculator.xlsx)
 
 ### Surgical procedures
 
@@ -161,10 +184,10 @@ It is advised to read every protocol before making lentivirus and ask for guidan
 
 ---
 # Safety procedures
-In addition to the [annual safety program](https://github.com/NeuralSyntaxLab/lab-handbook/wiki/Annual-Safety-Program) we are required to follow safety procedures for specific lab operations:
-
-* [Injecting lentivirus](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Lab%20SOPs/SOP-%20virus%20injection%20Yarden%20Cohen%20lab_16.05.2023.doc)
-* [Lasers](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Lab%20SOPs/%D7%93%D7%A8%D7%99%D7%A9%D7%95%D7%AA%20%D7%9C%D7%9E%D7%A2%D7%91%D7%93%D7%95%D7%AA%20%D7%9C%D7%99%D7%99%D7%96%D7%A8%20%D7%93%D7%A8%D7%92%D7%94%204%20%D7%A9%D7%9C%20%D7%99%D7%A8%D7%93%D7%9F%20%D7%9B%D7%94%D7%9F%2008.2022.docx)
+Please refer to the **Safety** tab in this wiki to find procedures regarding:
+* The annual safety program - This document updates every year. It is mandatory and contains all the major safety protocols in the lab.
+* SOPs
+* MSDSs
 
 ---
 # WIS computing resources
@@ -178,93 +201,7 @@ To connect mount `smb://isi.storwis.weizmann.ac.il`
 ## WEXAC
 ### Hardeware
 The lab owns a compute node with 4 GPUs (PowerEdge R750XA Server with 2 X Intel Xeon Platinum 8358 & 4 X NVIDIA Ampere A10)
-> [This open document](https://paper.dropbox.com/doc/Working-in-WAIC--BvuZ80vJqWyd3u_8zD2rBuk_Ag-ab6XDkhtm2V2zqt42ykmA#:uid=780812085531233133160523&h2) has a more complete and detailed information. It is also updated by many users. This manual is the place to provide some more concise or lab-specific guides for our way of working with WEXAC.
-### First Connection
-> ❕ In order to connect to Wexac servers, you should be connected to weizmann's inner network, either by being in the institute, or using the [VPN](https://www.weizmann.ac.il/WIT/network-services-campus-internet/remote-access/vpn).
-1. Download and install [MobaXterm](https://mobaxterm.mobatek.net/download-home-edition.html)
-	- This programs allow to connect to remote servers (using ssh or other protocols).
-2. After installing, open it and click on the "Session" button:
-
-![image](https://user-images.githubusercontent.com/19908942/209854676-74feed0d-2ce5-4177-9c4c-d23f2af5868e.png)
-
-4. Choose "SSH".
-5. For remote host fill `gaccess03.wexac.weizmann.ac.il`, tick the 'specify username' checkbox and specify your username.
-6. Click 'OK, and your'e connected!
-7. Your home folder should be created automatically under `/home/labs/yardenc/<your_username>`
-### Workflow
-> ❕ In order to connect to Wexac servers, you should be connected to weizmann's inner network, either by being in the institute, or using the [VPN](https://www.weizmann.ac.il/WIT/network-services-campus-internet/remote-access/vpn).
-
-Because we have our own private server, there is no need to use LSF (the task scheduling system). Instead, we can use our server directly (like running on a normal unix machine).
-It is still possible to use LSF throught the bsub command for the public queues. For guides on using it I recommend [this paper](https://paper.dropbox.com/doc/Working-in-WAIC--BvuZ80vJqWyd3u_8zD2rBuk_Ag-ab6XDkhtm2V2zqt42ykmA#:uid=587511013478669504938403&h2=Jobs-Scheduler-(LSF)).
-
-### Jupyter
-To run a jupyter server on the cluster, just run:
-`jupyter notebook --no-browser --ip "0.0.0.0" --port "$(shuf -i 30000-59999 -n 1)"`
-This line should start the jupyter server on the machine, and output something that looks like this:
-![image](https://user-images.githubusercontent.com/19908942/209867137-e8e572b1-000c-43d4-9683-e05da9f2f88e.png)
-To access the notebooks, just follow one of the links given in the output (here - http://gaccess03.wexac.weizmann.ac.il:56915/?token=... or http://127.0.0.1:56915/?token=...)
-
-
-#### VS Code
-It is possible to connect an IDE to the remote server and write, run and even debug from the comfort of your GUI. 
-1. Open visual studio code (or install it first).
-2.  You should see a side panel on the left of the window with the Extensions button, click it  (or  Ctrl+Shift+X by default)
-3.  Search & Install the following extentions:
-	- Python 
-	- Remote Development
-	- Remote - SSH: Editing Configuration Files
-	- Remote Explorer
-4.  Open the command palette by pressing Ctrl+Shift+P, search for the command Remote-SSH: Open SSH Configuration File..., press enter to execute, select the top-most option from the prompted list  (should be C:\Users\$PC_user$\.ssh) and paste the contents of the following (replacing `<username>` with your username):
-```
-Host cohenLabServer
-	HostName gaccess03.wexac.weizmann.ac.il
-	User <username>
-```
-> ❗ From this point you will need to be connected to the weizmann network or the VPN.
-5. Open the command palette by pressing Ctrl+Shift+P, search for the command  Remote-SSH: Connect Current Window to Host... press enter to execute, select the the server you wish to connect to from the prompted list.
->If it is the first time you connect to the specific server, you will need to choose linux as the server's OS and to ok a trust prompt.
-6. Enter your password  (twice) and you are connected, congrats!
-7.  You can now choose the explorer on the left panel, press the open a folder button and select the folder in the server containing the code to debug  (you might need to enter your password again).
-8.  Open the command palette by pressing Ctrl+Shift+P, search for the command Python: Select Interpreter press enter to execute.
-9.  Create a python file in your server directory, paste the following contents:
-```
-# Check if conda env is loaded by importing torch
-import torch
-# Check if gpu is available
-print("Yay") if torch.cuda.is_available() else print("Nay")
-p = 0
-np = p
-# Generate exception to trigger the debugger
-exp = p / np
-```
-10.  Open it in VSCode through SSH, with the Explorer  (in the side panel). Click on Debug and Run  (side panel…) and on create a launch.json file, choose the top-most option from the list.
-![](https://paper-attachments.dropboxusercontent.com/s_039E9F37E2012DD0D38B767B63D3A81987013B8F48B0A85E9D5CF3951F79BF11_1650730633214_debug1.png)
-The new json should look like:
-```
-{
-	// Use IntelliSense to learn about possible attributes.
-	// Hover to view descriptions of existing attributes.
-	// For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
-	"version": "0.2.0",
-	"configurations": [
-		{
-			"name": "Python: Current File",
-			"type": "python",
-			"request": "launch",
-			"program": "${file}",
-			"console": "integratedTerminal",
-			"justMyCode": true,
-			"args": [] // Command line arguments (leave [] if none).
-		}
-	]
-}
-```
-11.  Finally, go back to your python file and click the little green play button in the top-left portion of the screen, you should be able to see that the conda environment was activated, the args were sent and that you have access to a GPU. Most importantly, you debugger will stop when the program divides by zero:
-
-![](https://paper-attachments.dropboxusercontent.com/s_4E1F293CB99E22616BFDBE31816C177E6E041C1A376ED13650D413A07BFA94AE_1650732014401_debug2.png)
-
-I recommend VS code. For pycharm and others - [this link](https://paper.dropbox.com/doc/Working-in-WAIC--BvuZ80vJqWyd3u_8zD2rBuk_Ag-ab6XDkhtm2V2zqt42ykmA#:uid=780812085531233133160523&h2=IDEs) is very usefull. 
-
+> [This open document](https://paper.dropbox.com/doc/Working-in-WAIC--BvuZ80vJqWyd3u_8zD2rBuk_Ag-ab6XDkhtm2V2zqt42ykmA#:uid=780812085531233133160523&h2) has a more complete and detailed information. It is also updated by many users. [This manual](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Computing%20services/HowTo_WEXAC.md) is the place to provide some more concise or lab-specific guides for our way of working with WEXAC.
 ### Other resources
 Please check the following link for more information:
 * [A collective guide of some labs](https://paper.dropbox.com/doc/Working-in-WAIC--BvuZ80vJqWyd3u_8zD2rBuk_Ag-ab6XDkhtm2V2zqt42ykmA#:uid=780812085531233133160523&h2)
