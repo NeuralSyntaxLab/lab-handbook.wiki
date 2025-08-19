@@ -118,6 +118,9 @@ The **Recording setup** is similar to all experiments:
 	- Sound card can be chained and allow modularity in experiment size.
 * Sound cards are connected via USB to a computer that saves the data using the Boom Recorder software. 
 
+* For information on working with [Boomrecorder](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Sound%20recording/Working%20with%20BoomRecorder.md).
+
+* For information on working with [Focusrite](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Sound%20recording/Working%20with%20Focusrite.md).
 
 *Recording chamber and microphone placement guidelines:*
 
