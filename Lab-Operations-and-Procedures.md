@@ -16,6 +16,8 @@ Water bottles: Water bottles should be filled all the way, to ensure a proper se
 
 Seed: Birds de-husk their seeds, and the husk often fall back in the seed cup. Therefore, a cup might look full to you, but there might be nothing to eat for the bird and it might starve. Therefore, once every ~1-3 days (depending on the seed cup size & number of birds in the cage) blow over the cup above a trash can to remove husks, or throw away the top ~1 cm of seeds.
 
+Food enrichment: Green leaves, fruits, and vegetables are provided twice weekly to supplement and enrich the birds' diet.
+
 ### Duration of housing
 
 Our studies involve long term tracking of song development, and physiology recordings that may be long or short term. Therefore, each project and each experiment may have a different approved duration for keeping birds in the the recording setup (in sound-proof chambers). Before bringing birds into the lab, make sure to be acquainted with the approved protocol. That said, if your bird does not need to be in the lab, it is preferred to house it in the aviary.
