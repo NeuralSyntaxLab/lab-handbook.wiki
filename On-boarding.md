@@ -42,7 +42,7 @@ The exam is consistent out of 33 multiple-choice questions. The minimum grade to
 The tour needs to be scheduled with the animal facility manager.
 To schedule a lab tour, contact [Avishag Tuval](mailto:avishag.tuval@weizmann.ac.il)
 
-## 2. Lab-specific online course
+## Lab-specific online course
 Completion of the following modules is required:
 
 1. [ALAT 29: Birds (2018)](https://www.aalaslearninglibrary.org/app/library/course/4978).
@@ -52,3 +52,5 @@ Completion of the following modules is required:
 5. [LATG 17: Anesthesia and Analgesia](https://www.aalaslearninglibrary.org/app/library/course/4078).
 
 After completion of these courses, notify Yarden.
+
+# Reading list
