@@ -57,7 +57,7 @@ After completion of these courses, notify Yarden.
 
 A curated list of papers on songbird motor control, learning, and neurophysiology, organized by publication year.
 
-### 1982
+*1982*
 
 - [[Connections of vocal control nuclei in the canary telencephalon](https://doi.org/10.1002/cne.902070406)](https://doi.org/10.1002/cne.902070406) — Nottebohm, F., Paton, J. A. & Kelley, D. B. *Journal of Comparative Neurology* 207, 344–357 (1982).
 
