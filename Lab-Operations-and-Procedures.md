@@ -81,6 +81,7 @@ Euthanasia is most commonly done by injecting, IC (intracoelomic), with 250mg/kg
 Differences between the 3 cases and detailed steps are in [this protocol](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Animal%20Wellfare%20and%20Euthanasia/EuthanasiaProrotocls.md)
 
 ---
+
 # Experimental procedures
 
 Experimental procedures are strictly project-specific. While certain activities (e.g. sound recording) are shared by most of our experiments, we must obtain IACUC approvals to each project separately. Even procedures that are shared by **all** projects are often too detailed for this section. We, therefore, list the general standard procedures here with links to the detailed protocols:
@@ -102,11 +103,9 @@ Once the setup is ready, the system is very simple to operate and oversee:
 Our Python script automatically sends messages to a dedicated slack channel when the light turns on or off according to schedule. 
 the message contains the time when the light was turned on or off and in which acoustic chamber 
 
-
 * The system saves data
 The data is saved automatically by the Python script onto a .csv file at a path chosen by the user.
 once a day at 6:00, the data is transferred to a desired location on the storWis service. See [Copying data to the remote disk](https://github.com/NeuralSyntaxLab/acoustic_chamber_environment_control/tree/main#copying-data-to-the-remote-disk) for further information 
-
 
 ### Sound recording
 
@@ -156,7 +155,6 @@ To calculate how much drugs to give based on their concentration and dilution we
     - Implanting a glass window - TBD.
 * Epifluorescence verification of dye or fluorescence protein expression - Under constructions...
 * Antidromic identification - Under constructions...
-
 
 ### Immunohistochemistry
 * **Perfusion**: This protocol  
