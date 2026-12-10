@@ -7,6 +7,8 @@ Operations and procedures in our lab are curated in two complementary ways:
 
 As long as you have bird(s) in the lab, you are the one responsible for their care. This includes checking on your birds twice daily for general signs of good health, making sure that birds are socialized for a minimum of one hour per day, and making sure the birds have ad libitum access to food, water, grit, cuttle bone and the cage is clean and has a perch. Also check the temperature, humidity and lights (try to notice if the lights are on or off at a weird hour; they should be on between 14 hours/day for zebra finches and on a yearly cycle for canaries). Make sure you know how to verify that the light cycle for canaries is working properly. If the birds don't need any specific care (such as post-operative), you can ask other lab members or aviary personnel to check on your birds in the weekends and holidays. Upon your return to the lab, always double-check what they wrote when they signed off your health charts, and communicate well about when you need them to take over your bird care.
 
+A *sign sheet* for the weekly bird-care tasks is [found here](https://github.com/NeuralSyntaxLab/lab-handbook/blob/main/Lab%20Forms/LabTasks.docx). Daily, Weekly, and Monthly bird-care actions are ticked in the weekly sign sheet to keep track of this routine. Details of the actions are listed below: 
+
 ### Cage implements and food
 
 Each cage is provided with cuttlebone, grit and perches. The perches are positioned so the birds’ tail feathers do not rub against the cage when the bird is sitting on the perch. Perches are not to be positioned above seed or grit cups.
